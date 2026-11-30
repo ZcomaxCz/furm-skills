@@ -1,0 +1,450 @@
+{
+ "title": "Přežil bys mezi Kelty? Čechy před 2 100 lety",
+ "title_options": [
+  "Přežil bys mezi Kelty? Čechy před 2 100 lety",
+  "Proč se Čechy jmenují Bohemia? Přežil bys u Keltů?",
+  "Probudíš se u Keltů. Jak dlouho vydržíš?"
+ ],
+ "character": "a cartoon character with a large perfectly round white head with a thin black outline, two dot eyes, a small mouth, bright orange hoodie, dark blue jeans, white sneakers, round white mitten-like hands",
+ "style": "2D hand-drawn explainer illustration, simple round-headed cartoon characters with flat colors on richly detailed painted backgrounds, warm Iron Age palette of green, ochre, warm brown and red, subtle paper texture, cinematic 16:9, no text",
+ "palette": "warm Iron Age palette of fresh green, ochre, warm brown and checked red",
+ "facts": [
+  "Bójové (Boii) v Čechách, latinsky Boiohaemum (Tacitus, Velleius Paterculus) → Bohemia.",
+  "Oppida 2.–1. st. př. n. l.; Závist u Zbraslavi patří k největším (cca 170 ha); dále Stradonice, Hrazany, Třísov, Staré Hradisko.",
+  "Keltové v Čechách razili zlaté mince – lidově duhovky (pověra o konci duhy).",
+  "Hrnčířský kruh ve střední Evropě rozšířen v laténu; skleněné náramky typické pro laténskou kulturu.",
+  "Kalhoty (bracae) u Keltů a Germánů; Římané je považovali za barbarské.",
+  "Druidi – kněží, soudci, učitelé; ústní tradice (Caesar, Zápisky o válce galské).",
+  "Samhain – keltský svátek na přelomu října a listopadu, jeden z kořenů Halloweenu.",
+  "Vyplenění Říma Galy (Senony) kolem roku 390/387 př. n. l. – ne Bójové, ale keltský kmen.",
+  "Markomani pod Marobudem v Čechách na přelomu letopočtu.",
+  "Keltské jazyky dnes: irština, skotská gaelština, velština, bretonština (a obnovená kornština, manština).",
+  "Plinius starší: mýdlo (sapo) jako vynález Galů, užívané na vlasy.",
+  "Boudica, královna Icenů, povstání proti Římu 60/61 n. l.",
+  "Bójové v severní Itálii (oblast Boloně, 4.–2. st. př. n. l.).",
+  "Caesar: druidi neukládali své učení písmu.",
+  "Marobud, král Markomanů, založil v Čechách mocný svaz (kolem přelomu letopočtu)."
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "part": "Úvod",
+   "narration": "Minule tě záblesk vytáhl z doby ledové. Sníh je pryč, mamuti taky. Stojíš na zeleném kopci před dřevěnou hradbou a z brány na tebe zírá skupina lidí v kostkovaných pláštích.",
+   "image": "A green hill with a large Celtic hillfort on top: tall wooden palisade walls on an earth rampart, a big wooden gate with a watchtower, round thatched houses visible inside; in front of the gate the main character stands, medium-large in the foreground, looking up; a few adult Celts in colorful checked cloaks stand by the gate staring at him.",
+   "motion": {
+    "type": "veo",
+    "prompt": "Flat 2D cartoon illustration gently coming to life, same style and composition as the start frame. Static camera. A soft breeze moves the grass and the checked cloaks, and thin smoke rises from the houses behind the walls. The characters stand or sit calmly with a subtle idle breathing motion and blink. 8 seconds."
+   }
+  },
+  {
+   "id": "S02",
+   "part": "Úvod",
+   "narration": "Žádný led, žádné kožešiny. Kolem pole, lesy, ovce a kouř z komínů. A ty si poprvé za dlouhou dobu sundáváš kožich.",
+   "image": "The main character standing in a green meadow near the hillfort, happily taking off a thick fur cloak and holding it in his hands, sun shining; fields, forest and grazing sheep behind him.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom."
+   }
+  },
+  {
+   "id": "S03",
+   "part": "Úvod",
+   "narration": "Vítej mezi Kelty. Jsme v Čechách zhruba sto let před naším letopočtem. Dnes zjistíme, jestli bys přežil v keltském hradišti, mezi kováři, druidy a obchodníky. A taky, proč se naše země dodnes latinsky jmenuje Bohemia.",
+   "image": "Clean title-card composition: the main character in the center, surrounded by four small vignettes in the same style: a golden cup-shaped Celtic coin, a twisted golden neck ring, a clay jug, and a small round thatched house. Large empty plain area in the upper third reserved for a title.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Ikonky naskakují; nahoru titulek „KELTOVÉ“ v Remotionu."
+   }
+  },
+  {
+   "id": "S04",
+   "part": "Kde to jsi",
+   "narration": "Keltové žili v obrovské části Evropy. Od dnešní Francie a Británie až po Podunají. Nebyli jedna říše, ale spousta kmenů, které mluvily příbuznými jazyky a měly podobné zvyky.",
+   "image": "Hand-drawn illustrated map of Europe without labels: a large warm orange-tinted area covering what is today France, Britain, southern Germany, Bohemia, Austria and the Danube region, the Mediterranean in blue at the bottom; flat cartoon cartography style.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Mapa v Remotionu: oranžová oblast Keltů a zvýrazněné Čechy."
+   }
+  },
+  {
+   "id": "S05",
+   "part": "Kde to jsi",
+   "narration": "V Čechách žil kmen Bójů. A právě po nich zůstalo jméno. Římané naší zemi říkali Boiohaemum, domov Bójů. Z toho vzniklo Bohemia.",
+   "image": "A proud adult Celtic chieftain in a red checked cloak and a golden neck ring standing on a hill above a wide green valley with fields and a river, pointing at the land; the main character stands next to him, nodding.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom; štítek „Boiohaemum = domov Bójů“ v Remotionu."
+   }
+  },
+  {
+   "id": "S06",
+   "part": "Kde to jsi",
+   "narration": "A Bójové se nebáli cestovat. Část z nich odešla až do severní Itálie a usadila se v krajině kolem dnešní Boloně. Jiní se usadili v Podunají.",
+   "image": "A long line of adult Celts with ox carts, cattle and bundles travelling along a mountain road through the Alps toward a sunny valley in the south; the main character walks with them carrying a bundle.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý boční pan."
+   }
+  },
+  {
+   "id": "S07",
+   "part": "Kde to jsi",
+   "narration": "Mimochodem, Keltové nepsali knihy. Skoro všechno, co o nich víme, napsali jejich sousedé. Řekové a Římané. A ti o nich zrovna dvakrát hezky nepsali.",
+   "image": "A Roman writer in a white toga sits at a desk writing on a wax tablet with a stylus, looking down his nose; behind him through a window a Celtic hillfort far away on a green hill; the main character peeks over his shoulder curiously.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom na Římana."
+   }
+  },
+  {
+   "id": "S08",
+   "part": "Hradiště",
+   "narration": "Tohle není vesnice. Je to oppidum, keltské hradiště, skoro město. Jedno z největších stálo na Závisti, kousek od dnešní Prahy. Hradby z kamene, dřeva a hlíny obíhají celé návrší.",
+   "image": "A wide view of a large Celtic oppidum on a hilltop above a river: long walls built of stone, timber and earth around the whole hill, many thatched houses and workshops inside, paths and gardens; the main character stands on a path in the foreground looking at it.",
+   "motion": {
+    "type": "veo",
+    "prompt": "Flat 2D cartoon illustration gently coming to life, same style and composition as the start frame. Static camera. Thin smoke rises slowly from many houses inside the walls and the clouds drift gently across the sky. The characters stand or sit calmly with a subtle idle breathing motion and blink. 8 seconds."
+   }
+  },
+  {
+   "id": "S09",
+   "part": "Hradiště",
+   "narration": "Uvnitř jsou domy, dílny, sýpky, chlévy a cesty. Bydlí tu stovky lidí. Řemeslníci, obchodníci, zemědělci i bohatí bojovníci.",
+   "image": "Inside the Celtic oppidum: a busy street with wooden houses with thatched roofs, a granary on posts, a pigsty, people carrying baskets and leading a cow; the main character walks along the street looking around in wonder.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý boční pan přes ulici."
+   }
+  },
+  {
+   "id": "S10",
+   "part": "Hradiště",
+   "narration": "Domy jsou ze dřeva a z hliněné omítky, střechy ze slámy nebo rákosu. Uvnitř ohniště, lavice, kožešiny. Docela útulné. Hlavně proti chýši z mamutích kostí.",
+   "image": "Interior of a Celtic house: wooden walls with clay plaster, a thatched roof inside, a central hearth with a pot hanging above it, benches with furs, clay jars on shelves; the main character sits on a bench, relaxed and smiling.",
+   "motion": {
+    "type": "veo",
+    "prompt": "Flat 2D cartoon illustration gently coming to life, same style and composition as the start frame. Static camera. The hearth fire flickers warmly and steam rises gently from the pot above it. The characters stand or sit calmly with a subtle idle breathing motion and blink. 8 seconds."
+   }
+  },
+  {
+   "id": "S11",
+   "part": "Hradiště",
+   "narration": "Jen nečekej dlážděné ulice. Za deště je v hradišti bláto po kotníky. Ale aspoň že tu jsou studny a voda je čistší než ve středověké Praze.",
+   "image": "A muddy street inside the Celtic oppidum after rain, puddles and wooden planks laid over the mud, a stone well with a wooden bucket; the main character carefully steps on a plank, trying to keep his white sneakers clean.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom na tenisky."
+   }
+  },
+  {
+   "id": "S12",
+   "part": "Hradiště",
+   "narration": "A hygiena? Římský spisovatel Plinius tvrdil, že mýdlo vymysleli Galové, tedy Keltové. Používali ho hlavně na vlasy. Takže minule mýdlo nepomohlo, tady ho konečně máš.",
+   "image": "A Celtic man washes his long hair with soap foam in a wooden tub outside his house, smiling; the main character next to him holds a small piece of soap and looks at it delighted.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom na mýdlo."
+   }
+  },
+  {
+   "id": "S13",
+   "part": "První kontakt",
+   "narration": "Rozumět jim nebudeš. Keltské jazyky dnes přežívají jen v Irsku, Skotsku, Walesu a Bretani. Takže zase ruce, nohy a úsměv. Ale tentokrát máš něco navíc.",
+   "image": "The main character talks with gestures to three adult Celts in colorful checked cloaks and simple tunics who look at him curiously; one of them points at his orange hoodie; Celtic houses behind them.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom na Kelta ukazujícího na mikinu."
+   }
+  },
+  {
+   "id": "S14",
+   "part": "První kontakt",
+   "narration": "Tvoje džíny. Keltové nosí kalhoty. Římané se jim za to smáli, protože pořádný muž podle nich nosí tuniku. Takže v Římě bys byl barbar. Tady jsi skoro v módě.",
+   "image": "A Celtic man in checked woolen trousers and a tunic stands next to the main character; both look down at each other's trousers and grin; in the background a Roman in a toga raises his eyebrows disapprovingly.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Zoom na kalhoty; štítek „Kalhoty = keltská móda“ v Remotionu."
+   }
+  },
+  {
+   "id": "S15",
+   "part": "První kontakt",
+   "narration": "Oranžová mikina je ale problém. Keltové milují barvy a kostkované látky. Takže tě nikdo nepovažuje za čaroděje. Spíš si všichni chtějí sáhnout, z čeho to je.",
+   "image": "Several adult Celts in bright checked cloaks gather around the main character, curiously touching the fabric of his orange hoodie and admiring the color; the character smiles shyly.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom."
+   }
+  },
+  {
+   "id": "S16",
+   "part": "Řemesla",
+   "narration": "Keltové jsou mistři řemesla. Kováři, hrnčíři, sklenáři, šperkaři. Železo umějí kovat tak dobře, že některé jejich nástroje vypadají skoro jako dnešní.",
+   "image": "A Celtic blacksmith's workshop: the smith in a leather apron works at an anvil, finished iron tools hang on the wall: axes, sickles, scissors, a saw and nails; the main character looks at a pair of iron scissors in amazement.",
+   "motion": {
+    "type": "veo",
+    "prompt": "Flat 2D cartoon illustration gently coming to life, same style and composition as the start frame. Static camera. The forge fire glows warmly and a few small sparks drift up from the coals. The characters stand or sit calmly with a subtle idle breathing motion and blink. 8 seconds."
+   }
+  },
+  {
+   "id": "S17",
+   "part": "Řemesla",
+   "narration": "Hrnčíři tu točí nádoby na hrnčířském kruhu. To je ve střední Evropě novinka, kterou Keltové přinesli. Žádné šišaté misky, ale pěkné symetrické hrnce.",
+   "image": "A Celtic potter sitting at a potter's wheel shaping a smooth symmetrical clay pot, finished pots stand on shelves around him; the main character watches closely, impressed.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom na hrnčířský kruh."
+   }
+  },
+  {
+   "id": "S18",
+   "part": "Řemesla",
+   "narration": "A ženy tu nosí barevné skleněné náramky. Modré, zelené, žluté. Na tu dobu malé zázraky. A ty si uvědomíš, že vypadají skoro jako z obchodu na rohu.",
+   "image": "A Celtic craftswoman displays colorful glass bracelets in blue, green and yellow on a wooden board in her workshop; the main character holds one up to the light and smiles.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý pan přes náramky."
+   }
+  },
+  {
+   "id": "S19",
+   "part": "Řemesla",
+   "narration": "A zlatníci vyrábějí nákrčníky. Silné kovové kruhy kolem krku, často zlaté a krásně zdobené. Kdo ho nosí, dává najevo, že je někdo.",
+   "image": "A Celtic goldsmith holds up a shining twisted golden neck ring in his workshop, other jewelry lies on the table; a rich Celtic woman wearing a golden neck ring smiles; the main character looks at the ring with big eyes.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Zoom na zlatý nákrčník."
+   }
+  },
+  {
+   "id": "S20",
+   "part": "Peníze",
+   "narration": "A teď to nejlepší. Keltové v Čechách razí vlastní mince. Zlaté, malé a prohnuté jako miska. Lidé jim později říkali duhovky. Věřilo se, že padají z nebe tam, kde končí duha.",
+   "image": "Close-up of a wooden table with small cup-shaped golden Celtic coins, a little balance scale and a leather pouch; behind it through an open door a rainbow over a green field; the main character holds one coin up, amazed.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Zoom na mince; štítek „Duhovky“ v Remotionu."
+   }
+  },
+  {
+   "id": "S21",
+   "part": "Peníze",
+   "narration": "S mincemi se obchoduje. Sůl, kovy, látky, jantar ze severu a víno z jihu. Boháči si dovážejí víno ve velkých hliněných amforách. Pivo ale pije každý.",
+   "image": "A Celtic market inside the oppidum: traders with salt in sacks, rolls of colorful cloth, pieces of amber and tall clay wine amphorae; adults bargain and exchange coins; the main character walks between the stalls.",
+   "motion": {
+    "type": "veo",
+    "prompt": "Flat 2D cartoon illustration gently coming to life, same style and composition as the start frame. Static camera. Colorful cloth on the stalls moves gently in the breeze and the people bargain calmly. The characters stand or sit calmly with a subtle idle breathing motion and blink. 8 seconds."
+   }
+  },
+  {
+   "id": "S22",
+   "part": "Peníze",
+   "narration": "Tvoje šance na práci? Docela dobrá. V hradišti se pořád něco staví, kuje a vyrábí. A kdo umí pracovat, ten se tu uživí. A když se naučíš kovat, budou si tě vážit.",
+   "image": "The main character helps a Celtic builder carry a long wooden beam toward a new house under construction inside the oppidum; other workers thatch a roof.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý boční pan."
+   }
+  },
+  {
+   "id": "S23",
+   "part": "Jídlo",
+   "narration": "A co je k jídlu? Kaše, chléb, luštěniny, sýr a hodně vepřového. Keltové chovají prasata, ovce i krávy. Maso se peče, uzí i solí.",
+   "image": "A Celtic feast table in a large wooden hall: roasted pork, bread, cheese, bowls of porridge and wooden mugs; adults eat and laugh; the main character sits among them with a full plate, smiling.",
+   "motion": {
+    "type": "veo",
+    "prompt": "Flat 2D cartoon illustration gently coming to life, same style and composition as the start frame. Static camera. The hearth fire in the hall flickers and thin steam rises from the roasted meat. The characters stand or sit calmly with a subtle idle breathing motion and blink. 8 seconds."
+   }
+  },
+  {
+   "id": "S24",
+   "part": "Jídlo",
+   "narration": "A sůl je poklad. Bez ní se maso nedá uchovat na zimu. Proto se s ní obchoduje přes celou Evropu, z alpských dolů až sem.",
+   "image": "A Celtic trader opens a leather sack full of white salt on a wooden counter, a buyer weighs it carefully; the main character watches, surprised that salt is so valuable.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Zoom na sůl."
+   }
+  },
+  {
+   "id": "S25",
+   "part": "Jídlo",
+   "narration": "Brambory pořád nemáš. A kafe taky ne. Ale je tu čerstvý chléb, med a jablka. Proti době ledové je to tady hostina.",
+   "image": "The main character sits alone at a wooden table eating a big bowl of porridge with a spoon, with a happy satisfied face; above him a small thought bubble with a crossed-out potato.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom."
+   }
+  },
+  {
+   "id": "S26",
+   "part": "Jídlo",
+   "narration": "A k pití? Pivo, medovina a mléko. Voda ze studny nebo pramene. A víno jen pro ty nejbohatší, ředěné vodou, jak to dělali Řekové a Římané.",
+   "image": "A Celtic hall at evening: adults raise wooden mugs and a horn cup in a toast, a large clay amphora stands in the corner; the main character holds a mug of beer and raises it cheerfully.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom."
+   }
+  },
+  {
+   "id": "S27",
+   "part": "Víra",
+   "narration": "A pak jsou tu druidi. Kněží, soudci, léčitelé i učitelé v jednom. Znají byliny, hvězdy i zákony. A všechno se učí nazpaměť, celé roky. Své učení si podle Římanů nesměli zapisovat, aby se tajemství nedostalo ven.",
+   "image": "An old adult Celtic druid with a long white beard in a white robe sits under a big oak tree teaching a few attentive adult students; mistletoe hangs on the branches; the main character listens from the side.",
+   "motion": {
+    "type": "veo",
+    "prompt": "Flat 2D cartoon illustration gently coming to life, same style and composition as the start frame. Static camera. The oak leaves sway softly in the breeze and sunlight flickers through the branches. The characters stand or sit calmly with a subtle idle breathing motion and blink. 8 seconds."
+   }
+  },
+  {
+   "id": "S28",
+   "part": "Víra",
+   "narration": "Keltové uctívají mnoho bohů. Bohy hromu, řek, lesů i řemesel. Posvátná místa jsou v hájích, u pramenů a na kopcích.",
+   "image": "A sacred grove with tall old trees around a small clear spring, colorful ribbons and small offerings hang on the branches; the main character stands quietly at the edge of the grove.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom do háje."
+   }
+  },
+  {
+   "id": "S29",
+   "part": "Víra",
+   "narration": "A svátky slaví podle přírody. Jeden z nejznámějších začínal na konci října. Dnes ho trochu znáš. Říká se mu Halloween.",
+   "image": "Evening Celtic festival at the end of autumn: a big bonfire on a hill, adults gathered around it, carved turnips with faces glowing with small candles placed on stones; the main character looks at a glowing turnip and grins knowingly.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Zoom na vydlabanou řepu; štítek „Samhain“ v Remotionu."
+   }
+  },
+  {
+   "id": "S30",
+   "part": "Víra",
+   "narration": "A ženy? Mají tu víc slova, než by sis myslel. Můžou vlastnit majetek a v Británii jedna keltská královna, Boudica, dokonce vedla povstání proti Římanům.",
+   "image": "A proud adult Celtic woman with long red braids, a checked cloak and a golden neck ring stands confidently in front of her house, adults listening to her with respect; the main character stands among them.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom na ženu."
+   }
+  },
+  {
+   "id": "S31",
+   "part": "Nebezpečí",
+   "narration": "Ale idyla to není. Kmeny spolu často bojují. Proto ty mohutné hradby. Bohatství, dobytek a lidé se dají ukrást.",
+   "image": "A tall Celtic rampart wall with a wooden walkway at the top; a few watchmen in checked cloaks stand on the walkway looking out over the valley; the main character stands below the wall, looking up.",
+   "motion": {
+    "type": "veo",
+    "prompt": "Flat 2D cartoon illustration gently coming to life, same style and composition as the start frame. Static camera. The banners on the wall flutter gently in the wind and the clouds drift slowly. The characters stand or sit calmly with a subtle idle breathing motion and blink. 8 seconds."
+   }
+  },
+  {
+   "id": "S32",
+   "part": "Nebezpečí",
+   "narration": "Keltští bojovníci jsou slavní po celé Evropě. Velké štíty, dlouhé meče a hlasitý křik. Jedni keltští válečníci dokonce kdysi vyplenili samotný Řím.",
+   "image": "A proud adult Celtic warrior with a large painted oval shield and a long sword in its scabbard on his belt stands still in front of a wooden wall, wearing a bronze helmet and checked cloak; the main character stands next to him, comparing their sizes with a worried face.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom; štítek „Řím vypleněn Kelty: 390 př. n. l.“ v Remotionu."
+   }
+  },
+  {
+   "id": "S33",
+   "part": "Nebezpečí",
+   "narration": "A nemoci? Pořád žádná antibiotika. Ale druidi znají byliny a hojivé masti. A keltští ranhojiči měli překvapivě dobré nástroje.",
+   "image": "A Celtic healer's hut: dried herbs hanging from the ceiling, clay jars with ointments and a neat row of small bronze medical tools on a cloth; the healer bandages the main character's arm with a linen cloth.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý pan přes byliny."
+   }
+  },
+  {
+   "id": "S34",
+   "part": "Konec Keltů",
+   "narration": "Jenže keltské Čechy nebudou trvat věčně. Ze severu přicházejí germánské kmeny. Hradiště postupně pustnou a Bójové odcházejí.",
+   "image": "A long line of adult Celts with carts and cattle leaving the hillfort through the gate, walking down the hill on a road toward the horizon; the main character watches from the side of the road, sad.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý boční pan s průvodem."
+   }
+  },
+  {
+   "id": "S35",
+   "part": "Konec Keltů",
+   "narration": "Kolem přelomu letopočtů už v Čechách vládnou Markomani a jejich král Marobud tu založí mocnou říši. Ale jméno Bójů tu zůstane. Na dva tisíce let.",
+   "image": "An empty overgrown Celtic hillfort with broken wooden walls covered by grass and young trees, a quiet evening; the main character sits on the old rampart looking at the valley.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom-out, západ slunce."
+   }
+  },
+  {
+   "id": "S36",
+   "part": "Konec Keltů",
+   "narration": "A co po nich zůstalo dnes? Zlaté mince v muzeích, zbytky hradeb v lesích a jména. Bohemia a Boiohaemum. A možná i kus té keltské záliby v pivu.",
+   "image": "A bright museum display case with small golden cup-shaped Celtic coins, a twisted golden neck ring and glass bracelets; the main character in his orange hoodie looks at them through the glass, smiling.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom na vitrínu."
+   }
+  },
+  {
+   "id": "S37",
+   "part": "Konec Keltů",
+   "narration": "A kdo ví. Možná jednou archeologové najdou v keltském hradišti zip od oranžové mikiny. A nikdo nebude chápat, co tam dělá.",
+   "image": "Two archaeologists in modern outdoor clothes kneel in an excavation pit with brushes, one holds up a small metal zipper and both look at it, completely puzzled; layers of soil and old stones around them.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Zoom na zip."
+   }
+  },
+  {
+   "id": "S38",
+   "part": "Verdikt",
+   "narration": "Takže, jak dlouho bys vydržel? Možná překvapivě dlouho. Máš kalhoty, které tu nikoho nepohorší, a umíš pracovat rukama. Teda trochu.",
+   "image": "Three-panel composition (assembled in Remotion from other scenes).",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Tři panely z obrázků S14, S22, S32; nad ně „1. DEN / 1. MĚSÍC / ROKY“ v Remotionu."
+   }
+  },
+  {
+   "id": "S39",
+   "part": "Verdikt",
+   "narration": "Největší riziko? Válka mezi kmeny a nemoci. Ale kdybys měl štěstí, zažil bys jednu z nejbohatších dob našich dějin, o které se ve škole skoro nemluví. Hradiště plná řemeslníků, zlaté mince a obchod přes celou Evropu.",
+   "image": "Sunset over the Celtic oppidum on the hill: golden light on thatched roofs and walls, smoke rising from the houses; the main character sits on a hill in the foreground, seen from behind, wearing a checked cloak over his orange hoodie.",
+   "motion": {
+    "type": "veo",
+    "prompt": "Flat 2D cartoon illustration gently coming to life, same style and composition as the start frame. Static camera. The warm sunset light glows softly and thin smoke rises slowly from the houses. The character, seen from behind, sits calmly and does not turn around. 8 seconds."
+   }
+  },
+  {
+   "id": "S40",
+   "part": "Verdikt",
+   "narration": "Příště skočíme o kus dopředu. Do devátého století, kdy na Moravě vzniká první velký slovanský stát. Velká Morava.",
+   "image": "Teaser: a Great Moravian stronghold with wooden walls and a small white stone church on a hill above a river; the main character appears in a flash of white light in front of the gate, while Slavic people in simple linen clothes stare at him.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Bílý záblesk, zoom-out; „PŘÍŠTĚ: VELKÁ MORAVA“ v Remotionu."
+   }
+  },
+  {
+   "id": "S41",
+   "part": "Závěr",
+   "narration": "Mimochodem, ten druid ti před odchodem dal radu. Až tě zase odnese záblesk, nezapomeň si s sebou vzít kalhoty. Hlavně do Říma.",
+   "image": "The old druid with a long white beard wags his finger at the main character with a playful smile, while the character laughs; a soft white glow starts to appear around the character.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Rychlý zoom, na konci bílý záblesk."
+   }
+  },
+  {
+   "id": "S42",
+   "part": "Závěr",
+   "narration": "A jestli se ti video líbilo, dej like a odběr. Keltové by ti za to dali duhovku.",
+   "image": "The main character stands in the center on a plain warm paper background, wearing a red checked Celtic cloak over his orange hoodie, smiling and giving a big thumbs-up with one hand and waving with the other; plenty of empty space on both sides for buttons to be added later.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Tlačítka LIKE a ODEBÍRAT v Remotionu."
+   }
+  }
+ ]
+}
