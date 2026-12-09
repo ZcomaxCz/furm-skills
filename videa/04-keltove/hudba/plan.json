@@ -1,0 +1,52 @@
+{
+ "music_level": 0.07,
+ "sources": [
+  {
+   "id": "src-hradiste",
+   "length": 75,
+   "prompt": "Warm, lively Celtic folk instrumental: tin whistle melody, bodhrán frame drum, plucked harp and soft fiddle, around 100 BPM, cheerful village and market mood, quiet, seamless loopable phrase."
+  },
+  {
+   "id": "src-mystika",
+   "length": 70,
+   "prompt": "Mystical, calm Celtic instrumental: slow harp arpeggios, soft low whistle and gentle drone, misty sacred grove atmosphere, slow tempo, quiet, seamless loopable phrase."
+  },
+  {
+   "id": "src-napeti",
+   "length": 45,
+   "prompt": "Tense Celtic war instrumental: deep steady frame drums, low horn drone and short fiddle motifs, restrained and ominous, quiet, seamless loopable phrase."
+  }
+ ],
+ "tracks": [
+  {
+   "source": "src-hradiste",
+   "start": 0,
+   "end": 313.24,
+   "id": "t1"
+  },
+  {
+   "source": "src-mystika",
+   "start": 313.24,
+   "end": 361.64,
+   "id": "t2"
+  },
+  {
+   "source": "src-napeti",
+   "start": 361.64,
+   "end": 392.49,
+   "id": "t3"
+  },
+  {
+   "source": "src-mystika",
+   "start": 392.49,
+   "end": 470.49,
+   "id": "t4"
+  },
+  {
+   "source": "src-hradiste",
+   "start": 470.49,
+   "end": 486.06,
+   "id": "t5"
+  }
+ ]
+}
