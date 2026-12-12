@@ -1,0 +1,52 @@
+{
+ "music_level": 0.07,
+ "sources": [
+  {
+   "id": "src-zima",
+   "length": 75,
+   "prompt": "Warm early medieval Slavic folk instrumental in winter: soft plucked gusle-like strings, wooden flute melody, gentle frame drum, light sleigh-bell shimmer, cozy and curious mood, around 90 BPM, quiet, seamless loopable phrase."
+  },
+  {
+   "id": "src-svatek",
+   "length": 70,
+   "prompt": "Calm sacred early medieval Christmas instrumental: soft low drone, gentle hand bells, slow plucked harp and wooden flute, candlelit church on a winter night, peaceful and moving, slow tempo, quiet, seamless loopable phrase."
+  },
+  {
+   "id": "src-napeti",
+   "length": 45,
+   "prompt": "Tense early medieval instrumental: deep steady war drums, low horn drone and short dark string motifs, cold winter threat, restrained and ominous, quiet, seamless loopable phrase."
+  }
+ ],
+ "tracks": [
+  {
+   "source": "src-zima",
+   "start": 0,
+   "end": 182.38,
+   "id": "t1"
+  },
+  {
+   "source": "src-svatek",
+   "start": 182.38,
+   "end": 265.65,
+   "id": "t2"
+  },
+  {
+   "source": "src-zima",
+   "start": 265.65,
+   "end": 350.93,
+   "id": "t3"
+  },
+  {
+   "source": "src-napeti",
+   "start": 350.93,
+   "end": 381.79,
+   "id": "t4"
+  },
+  {
+   "source": "src-svatek",
+   "start": 381.79,
+   "end": 448.66,
+   "id": "t5"
+  }
+ ]
+}
