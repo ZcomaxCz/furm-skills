@@ -3,6 +3,7 @@ import { Episode, episodeFrames, FPS } from "./Episode";
 import { Short, ShortProps, shortFrames } from "./Short";
 import { Episode2, episode2Frames } from "./Episode2";
 import { Episode3, episode3Frames } from "./Episode3";
+import { Episode4, episode4Frames } from "./Episode4";
 
 // shorty z dílu: úseky v sekundách hlavního videa
 const SHORTS: Record<string, ShortProps> = {
@@ -54,6 +55,13 @@ export const Root: React.FC = () => (
       id="DobaLedova"
       component={Episode3}
       durationInFrames={episode3Frames}
+      fps={FPS}
+      width={1920}
+      height={1080}
+    />    <Composition
+      id="Keltove"
+      component={Episode4}
+      durationInFrames={episode4Frames}
       fps={FPS}
       width={1920}
       height={1080}
