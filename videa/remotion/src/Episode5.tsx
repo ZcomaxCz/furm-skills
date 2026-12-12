@@ -230,12 +230,17 @@ const Overlay5: React.FC<{ id: string; frames: number }> = ({ id, frames }) => {
         </>
       );
       case "S23": return <Candle x="50.5%" y="52%" r={16} />;
-      case "S25": return <FireGlow x="50%" y="50%" />;
+      case "S25": return <FireGlow x="14%" y="45%" w={18} h={25} />;
       case "S26": return <Caption text="1812 · první stromek v Čechách" delay={60} />;
-      case "S28": return <FireGlow x="30%" y="55%" w={25} h={30} />;
+      case "S28": return <FireGlow x="86%" y="40%" w={18} h={25} />;
       case "S30": return <Caption text="864 · Ludvík Němec" delay={60} />;
       case "S32": return <Caption text="kolem 906 · konec Velké Moravy" delay={60} />;
-      case "S34": return <Candle x="50%" y="45%" r={25} />;
+      case "S34": return (
+        <>
+          <Candle x="34%" y="68%" r={14} />
+          <FireGlow x="87%" y="52%" w={16} h={24} />
+        </>
+      );
       case "S35": return (
         <>
           <KrasneVanoce />
