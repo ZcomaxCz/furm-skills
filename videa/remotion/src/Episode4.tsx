@@ -1,4 +1,4 @@
-import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Easing, Img, interpolate, random, staticFile, useCurrentFrame } from "remotion";
 import data4 from "../../04-keltove/scenes.json";
 import durations4 from "../../04-keltove/audio/durations.json";
 import { makeEpisode } from "./Episode";
@@ -132,6 +132,55 @@ const Glow: React.FC<{ frames: number }> = ({ frames }) => {
   return <AbsoluteFill style={{ background: "radial-gradient(ellipse 30% 45% at 60% 50%, #fff, rgba(255,255,255,0) 70%)", opacity: o }} />;
 };
 
+// kouř z komínů: body v procentech obrazu
+const Smoke: React.FC<{ pts: [number, number][]; scale?: number }> = ({ pts, scale = 1 }) => {
+  const f = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      {pts.flatMap(([x, y], i) =>
+        Array.from({ length: 6 }).map((_, k) => {
+          const life = 120;
+          const t = ((f + k * (life / 6) + random(`o${i}`) * life) % life) / life;
+          const sz = (14 + t * 46) * scale;
+          return (
+            <div
+              key={`${i}-${k}`}
+              style={{
+                position: "absolute",
+                left: `calc(${x}% + ${Math.sin(t * 5 + i) * 10 * scale + t * 30 * scale}px - ${sz / 2}px)`,
+                top: `calc(${y}% - ${t * 150 * scale}px - ${sz / 2}px)`,
+                width: sz, height: sz, borderRadius: "50%",
+                background: "rgba(235,232,225,0.9)", filter: `blur(${4 + t * 8}px)`,
+                opacity: Math.sin(t * Math.PI) * 0.55,
+              }}
+            />
+          );
+        })
+      )}
+    </AbsoluteFill>
+  );
+};
+const Sparks: React.FC<{ x: number; y: number }> = ({ x, y }) => {
+  const f = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      {Array.from({ length: 14 }).map((_, i) => {
+        const life = 40 + random(`l${i}`) * 30;
+        const t = ((f + random(`p${i}`) * life) % life) / life;
+        return (
+          <div key={i} style={{
+            position: "absolute",
+            left: `calc(${x}% + ${(random(`d${i}`) - 0.5) * 120 * t}px)`,
+            top: `calc(${y}% - ${t * 220}px)`,
+            width: 5, height: 5, borderRadius: "50%", background: "#ffc46b",
+            boxShadow: "0 0 8px 3px rgba(255,150,50,0.8)", opacity: 1 - t,
+          }} />
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
 // titulní karta: obrázek posunutý dolů, aby nadpis nepřekrýval postavu
 const TitleCard: React.FC<{ frames: number }> = () => (
   <AbsoluteFill style={{ background: "#efe7d6" }}>
@@ -140,31 +189,51 @@ const TitleCard: React.FC<{ frames: number }> = () => (
 );
 
 // Veo klipy, které zatím chybí -> statický obrázek s Ken Burns
-const MISSING_CLIPS = ["S01", "S08", "S10", "S16", "S21", "S23", "S27", "S31", "S39"];
+const MISSING_CLIPS = ["S01", "S08", "S10", "S16", "S21", "S23", "S27", "S31"];
 
 const Overlay4: React.FC<{ id: string; frames: number }> = ({ id, frames }) => {
   const still = (s: string) => MISSING_CLIPS.includes(s);
   switch (id) {
     case "S01":
-      return <Caption text="Čechy · 100 let př. n. l." delay={20} />;
+      return (
+        <>
+          {still(id) && <Smoke pts={[[25, 19], [36, 21], [72, 19]]} scale={0.7} />}
+          <Caption text="Čechy · 100 let př. n. l." delay={20} />
+        </>
+      );
     case "S03":
       return <Title text="KELTOVÉ" sub="Přežil bys mezi Kelty?" />;
     case "S05":
       return <Caption text="Boiohaemum → Bohemia" delay={60} />;
     case "S08":
-      return <Caption text="Oppidum Závist u Prahy" delay={60} />;
+      return (
+        <>
+          {still(id) && <Smoke pts={[[38, 36], [52, 30], [61, 38], [72, 33]]} scale={0.5} />}
+          <Caption text="Oppidum Závist u Prahy" delay={60} />
+        </>
+      );
     case "S10":
       return still(id) ? <FireGlow x="50%" y="78%" /> : null;
     case "S12":
       return <Caption text="Plinius Starší: mýdlo vymysleli Galové" delay={40} />;
     case "S16":
-      return still(id) ? <FireGlow x="82%" y="55%" /> : null;
+      return still(id) ? (
+        <>
+          <FireGlow x="88%" y="58%" />
+          <Sparks x={88} y={58} />
+        </>
+      ) : null;
     case "S20":
       return <Caption text="Duhovky · keltské zlaté mince" delay={60} />;
     case "S23":
       return still(id) ? <FireGlow x="50%" y="35%" /> : null;
     case "S29":
-      return <Caption text="Samhain → Halloween" delay={60} />;
+      return (
+        <>
+          <FireGlow x="45%" y="45%" />
+          <Caption text="Samhain → Halloween" delay={60} />
+        </>
+      );
     case "S30":
       return <Caption text="Boudica · 1. století n. l." delay={90} />;
     case "S32":
