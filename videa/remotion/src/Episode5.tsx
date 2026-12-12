@@ -3,7 +3,7 @@ import data5 from "../../05-velka-morava/scenes.json";
 import durations5 from "../../05-velka-morava/audio/durations.json";
 import { makeEpisode } from "./Episode";
 import { Buttons, FlashOut, makeVerdict } from "./Episode2";
-import { Candle, FireGlow, Glow, Smoke, Snow, Sparks } from "./Effects";
+import { Candle, FireGlow, Glow, Snow, Sparks } from "./Effects";
 import { Caption, INK, ORANGE, PAPER, Title, font, usePop } from "./Overlays";
 
 const DIR = "05-velka-morava";
@@ -189,17 +189,17 @@ const Overlay5: React.FC<{ id: string; frames: number }> = ({ id, frames }) => {
     switch (id) {
       case "S01": return <Caption text="Velká Morava · prosinec 863" delay={20} />;
       case "S03": return <Title text="VÁNOCE NA VELKÉ MORAVĚ" sub="Přežil bys Vánoce v roce 863?" />;
-      case "S05": return <Caption text="Kníže Rostislav · 846–870" delay={30} />;
-      case "S07": return <Caption text="Konstantin (Cyril) a Metoděj · 863" delay={40} />;
-      case "S08": return (
+      case "S05": return (
         <>
-          <Smoke pts={[[30, 40], [48, 36], [66, 40]]} scale={0.5} />
-          <Caption text="Mikulčice" delay={30} />
+          <FireGlow x="50%" y="60%" w={14} h={18} />
+          <Caption text="Kníže Rostislav · 846–870" delay={30} />
         </>
       );
+      case "S07": return <Caption text="Konstantin (Cyril) a Metoděj · 863" delay={40} />;
+      case "S08": return <Caption text="Mikulčice" delay={30} />;
       case "S09": return <Caption text="nejméně 12 kostelů" delay={60} />;
-      case "S10": return <FireGlow x="15%" y="60%" />;
-      case "S11": return <FireGlow x="25%" y="60%" />;
+      case "S10": return <FireGlow x="73%" y="52%" w={22} h={30} />;
+      case "S11": return <FireGlow x="71%" y="42%" w={22} h={30} />;
       case "S13": return <Caption text="Gombíky · velkomoravské knoflíky" delay={120} />;
       case "S15": return <Caption text="Vánoce ← wîhe naht · svatá noc" delay={60} />;
       case "S16": return <Candle x="50%" y="40%" />;
