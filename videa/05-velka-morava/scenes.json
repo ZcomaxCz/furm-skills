@@ -1,0 +1,392 @@
+{
+ "title": "Přežil bys Vánoce na Velké Moravě? Rok 863",
+ "title_options": [
+  "Přežil bys Vánoce na Velké Moravě? Rok 863",
+  "Vánoce před 1 160 lety: žádný stromeček, žádný kapr",
+  "Přežil bys Vánoce v 9. století?"
+ ],
+ "character": "a cartoon character with a large perfectly round white head with a thin black outline, two dot eyes, a small mouth, bright orange hoodie, dark blue jeans, white sneakers, round white mitten-like hands",
+ "style": "2D hand-drawn explainer illustration, simple round-headed cartoon characters with flat colors on richly detailed painted backgrounds, wintry early medieval palette of snowy white, cold blue-grey, warm firelight amber and wood brown, subtle paper texture, cinematic 16:9, no text",
+ "palette": "wintry early medieval palette of snowy white, cold blue-grey, warm firelight amber, wood brown and natural linen",
+ "facts": [
+  "Rostislav, kníže Velké Moravy 846–870; žádost o učitele u byzantského císaře Michala III. (862).",
+  "Konstantin (Cyril, jméno přijal až před smrtí 869 v Římě) a Metoděj ze Soluně, příchod na Moravu 863.",
+  "Před nimi působili na Moravě franští (bavorští) kněží s latinskou liturgií.",
+  "Hlaholice – písmo, které vytvořil Konstantin pro slovanský jazyk; staroslověnské překlady liturgických knih.",
+  "Mikulčice-Valy: hradiště na ostrovech řeky Moravy, odkryto 12 kostelů, palác.",
+  "Velkomoravské obydlí: zahloubené domy s kamennou pecí v rohu.",
+  "Gombíky – kulovité ozdobné knoflíky ze stříbra a zlata, typické pro Velkou Moravu.",
+  "Slovo Vánoce z němčiny (stř. horní něm. wîhenaht, svatá noc).",
+  "Kračún – staré slovanské označení zimního slunovratu/Vánoc (slovenská nářečí, kračúnsky chlieb); maď. karácsony považováno za slovanskou výpůjčku.",
+  "Koleda z lat. calendae (první den měsíce).",
+  "Adventní a štědrovečerní půst; maso až na Boží hod.",
+  "Kapr jako vánoční jídlo se rozšířil až v novověku (masově 19.–20. st.).",
+  "První vánoční stromek v Čechách: 1812, Jan Karel Liebich, ředitel Stavovského divadla, zámeček v Libni.",
+  "Ludvík Němec táhl na Moravu 864, Rostislav se podrobil (obležení u Dowiny).",
+  "Po smrti Metoděje (885) byli jeho žáci vyhnáni, část prodána do otroctví (Benátky).",
+  "Zánik Velké Moravy kolem roku 906/907 (Maďaři).",
+  "Žáci odešli do Bulharska; tam vznikla cyrilice (Kliment Ochridský / Preslavská škola)."
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "part": "Úvod",
+   "narration": "Minule ses rozloučil s Kelty a záblesk tě odnesl dál. Tentokrát přistáváš do sněhu. Je prosinec, mrzne a před tebou nad zamrzlou řekou stojí obří hradiště s dřevěnými hradbami. A za nimi se bělají kamenné kostely.",
+   "image": "Winter landscape with light snow falling: a large Great Moravian hillfort on an island between frozen river branches, a tall wooden palisade on a rampart of earth and stone, a wooden gate with a tower, snowy thatched wooden houses and two small white plastered stone churches visible inside; the main character stands in the snow in the foreground, arms wrapped around himself, shivering; a few Slavs in fur coats stand by the gate staring at him.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom, padající sníh v Remotionu."
+   }
+  },
+  {
+   "id": "S02",
+   "part": "Úvod",
+   "narration": "Klepeš se zimou v mikině, ale v duchu se těšíš. Vždyť jsou Vánoce. Svařák, cukroví, stromeček, kapr. Hned to tu najdeš. Nebo ne?",
+   "image": "The main character stands in the snow in front of the hillfort gate with a dreamy happy face; above his head a simple cartoon thought bubble shows a decorated Christmas tree, a steaming mug and a plate of Christmas cookies.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom, sníh."
+   }
+  },
+  {
+   "id": "S03",
+   "part": "Úvod",
+   "narration": "Vítej na Velké Moravě. Je rok 863, pár dní před Vánoci. Dnes zjistíme, jestli bys přežil Vánoce v devátém století. Co se tu jí, co se slaví a proč tu nenajdeš ani jeden stromeček.",
+   "image": "Clean title-card composition in a snowy setting: the main character in the center, surrounded by four small vignettes in the same style: a round ornamented silver button, a small white stone church, a clay bowl of porridge with a wooden spoon and honey, and a burning beeswax candle. Large empty plain area in the upper third reserved for a title.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Titulní karta v Remotionu."
+   }
+  },
+  {
+   "id": "S04",
+   "part": "Kde to jsi",
+   "narration": "Velká Morava je první velký stát západních Slovanů. Leží hlavně na dnešní jižní Moravě a západním Slovensku. A v době největší slávy na čas sahá i do Čech, Slezska a Panonie.",
+   "image": "Map built in Remotion.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Mapa v Remotionu: jádro Velké Moravy a největší rozsah."
+   }
+  },
+  {
+   "id": "S05",
+   "part": "Kde to jsi",
+   "narration": "Vládne tu kníže Rostislav. A má velký problém. Ze západu tlačí Frankové a jejich kněží tu kážou latinsky. Tomu tady skoro nikdo nerozumí.",
+   "image": "A Slavic prince in a rich fur-trimmed cloak with shiny round golden buttons sits on a carved wooden throne in a timber hall, frowning; at the door two Frankish priests in Latin church robes hold a big book; the main character stands at the side of the hall, listening.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý pan."
+   }
+  },
+  {
+   "id": "S06",
+   "part": "Kde to jsi",
+   "narration": "Tak Rostislav udělá chytrý tah. Pošle posly až do Konstantinopole, k byzantskému císaři. A požádá ho o učitele, kteří budou lidi učit v jejich vlastním jazyce.",
+   "image": "A Byzantine palace hall with marble columns and golden mosaics: an emperor in a purple robe and a golden crown sits on a throne and receives two Slavic envoys in fur cloaks who bow to him; the main character peeks out from behind a column, amazed.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom."
+   }
+  },
+  {
+   "id": "S07",
+   "part": "Kde to jsi",
+   "narration": "A císař pošle dva bratry ze Soluně. Konstantina, kterému dnes říkáme Cyril, a Metoděje. Na Moravu dorazili v roce 863. Takže tyhle Vánoce tu budou slavit nejspíš poprvé.",
+   "image": "Two brothers in dark Byzantine monk robes arrive at the snowy hillfort gate: the younger one slim, holding a book, the older one with a short beard and a walking staff; Slavs welcome them with a round loaf of bread; the main character stands by the gate and waves at them.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom, sníh."
+   }
+  },
+  {
+   "id": "S08",
+   "part": "Hradiště",
+   "narration": "Tohle hradiště jsou Mikulčice, jedno z hlavních center celé říše. Leží na ostrovech mezi rameny řeky Moravy. Kolem vede silná hradba ze dřeva, kamene a hlíny.",
+   "image": "Wide winter view of a large Slavic hillfort on islands between frozen river branches: a strong wall of timber, stone and earth around it, many snowy wooden houses inside, several small white stone churches, smoke rising from roofs; the main character stands on a wooden bridge in the foreground looking at it.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý pan, kouř a sníh v Remotionu."
+   }
+  },
+  {
+   "id": "S09",
+   "part": "Hradiště",
+   "narration": "A uvnitř? Kníže tu má palác a archeologové tu našli nejméně dvanáct kostelů. V devátém století, uprostřed bažin. Na tu dobu skoro velkoměsto.",
+   "image": "Inside the hillfort on a snowy day: a large wooden prince's palace, several small white plastered stone churches with round apses, snow on the roofs, people in fur coats walking along paths; the main character looks up at the churches, amazed.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom."
+   }
+  },
+  {
+   "id": "S10",
+   "part": "Hradiště",
+   "narration": "Obyčejní lidé ale v paláci nebydlí. Žijí v malých domech zapuštěných do země. Uvnitř kamenná pec v rohu, lavice, kožešiny a kouř, který odchází, kudy se mu zachce.",
+   "image": "Interior of a small Slavic house sunken into the ground: walls of logs and wattle, a low roof, a dome-shaped stone and clay oven glowing in the corner, a bench with furs, clay pots, smoke under the roof; a Slavic family sits by the oven; the main character climbs down the wooden steps into the house.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom, záře ohně."
+   }
+  },
+  {
+   "id": "S11",
+   "part": "Hradiště",
+   "narration": "V zimě je to ale výhoda. Země kolem drží teplo. Sedneš si k peci, natáhneš ruce a poprvé za celý den necítíš prsty jako rampouchy.",
+   "image": "The main character sits close to the glowing stone oven inside the house, holding his hands toward the warmth with a blissful face; a small Slavic child sitting next to him grins at him.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Záře ohně v Remotionu."
+   }
+  },
+  {
+   "id": "S12",
+   "part": "Lidé",
+   "narration": "Domluvit se bude o něco jednodušší než u Keltů. Lidé tu mluví slovansky, jazykem, ze kterého jednou vznikne čeština a slovenština. Pár slov poznáš. Voda, chléb, bratr, zima.",
+   "image": "In a snowy courtyard of the hillfort a Slavic man holds up a round loaf of bread and a jug of water, pointing at them as if naming them; the main character's face lights up as he understands; other villagers in winter clothes smile.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom, sníh."
+   }
+  },
+  {
+   "id": "S13",
+   "part": "Lidé",
+   "narration": "Tvoje oranžová mikina tu ale svítí jako pochodeň. Lidé nosí lněné košile, vlněné pláště a kožichy. A bohatí se chlubí gombíky. To jsou kulaté stříbrné a zlaté ozdobné knoflíky, typické pro Velkou Moravu.",
+   "image": "Slavic villagers in linen shirts, woolen cloaks and fur coats look in surprise at the main character's bright orange hoodie; a rich man in a fine cloak proudly shows off the shiny round silver and gold ornamental buttons on his clothes.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý pan."
+   }
+  },
+  {
+   "id": "S14",
+   "part": "Lidé",
+   "narration": "Jedna starší žena se na tebe podívá, zavrtí hlavou a hodí ti přes ramena kožich. Prý abys nezmrzl ještě před svátky. Tak to je tvůj první vánoční dárek.",
+   "image": "An older Slavic woman with a headscarf kindly puts a big fur cloak over the main character's shoulders, shaking her head; the orange hoodie is still clearly visible in front; the main character smiles gratefully; snowy houses behind them.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom, sníh."
+   }
+  },
+  {
+   "id": "S15",
+   "part": "Vánoce",
+   "narration": "A teď ty Vánoce. Slovo Vánoce tu ještě nikdo nezná. Do češtiny se dostane až později z němčiny, ze slova pro svaté noci.",
+   "image": "Inside the warm house the main character draws a simple Christmas tree with charcoal on a wooden board and shows it to a Slavic family sitting by the oven; the family looks at the drawing completely puzzled.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom."
+   }
+  },
+  {
+   "id": "S16",
+   "part": "Vánoce",
+   "narration": "Křesťanství tu už znají. Franští kněží tu křtí lidi už léta. Jenže mše jsou v latině a lidé v kostele jen stojí a nerozumí ani slovo.",
+   "image": "Inside a small candle-lit stone church a Frankish priest reads from a large book at the altar; the Slavic people stand and look confused, one of them yawns; the main character scratches his head.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Mihotání svíček v Remotionu."
+   }
+  },
+  {
+   "id": "S17",
+   "part": "Vánoce",
+   "narration": "Konstantin proto vymyslel úplně nové písmo. Hlaholici. Speciálně pro slovanský jazyk. A s bratrem přeložili do slovanštiny bohoslužebné knihy.",
+   "image": "By candlelight at a wooden table the younger monk writes rows of curly abstract symbols with a quill on parchment, the older monk with a short beard watches beside him; the main character looks over his shoulder in wonder. The symbols are decorative shapes, not readable letters.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom, svíčka."
+   }
+  },
+  {
+   "id": "S18",
+   "part": "Vánoce",
+   "narration": "Takže o těchhle Vánocích se může stát něco, co tu ještě nikdo nezažil. Bohoslužba ve slovanském jazyce. Lidé najednou rozumí, o čem se v kostele mluví. A ty taky. Aspoň trochu.",
+   "image": "Christmas service in a small candle-lit stone church: the older monk with a short beard holds a book and speaks to the people; the Slavic people listen with happy, moved faces, a woman puts her hand on her heart; the main character stands among them in his fur cloak, smiling.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Mihotání svíček, záře."
+   }
+  },
+  {
+   "id": "S19",
+   "part": "Vánoce",
+   "narration": "Jenže staré zvyky nezmizí ze dne na den. Slované odjakživa slaví zimní slunovrat. Nejdelší noc v roce. Od té chvíle se den zase prodlužuje a slunce se vrací.",
+   "image": "Winter solstice night: Slavic villagers stand around a big bonfire on a snowy hill under a starry sky, sparks flying up; the main character warms himself among them.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Oheň a jiskry v Remotionu."
+   }
+  },
+  {
+   "id": "S20",
+   "part": "Vánoce",
+   "narration": "Na Slovensku se tomuhle času dlouho říkalo Kračún. A Maďaři dodnes Vánocům říkají karácsony. Slovem, které si nejspíš půjčili právě od Slovanů.",
+   "image": "On a dark winter evening a Slavic woman places a big round festive loaf of bread on a wooden table decorated with ears of grain, straw lies under the table and a candle burns; the main character looks at the bread curiously.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom, svíčka."
+   }
+  },
+  {
+   "id": "S21",
+   "part": "Vánoce",
+   "narration": "A koleda? To slovo pochází z latinského kalendae, tak Římané říkali prvnímu dni v měsíci. Ale obcházet domy, zpívat a přát hojnost, to je v Evropě zvyk hodně starý.",
+   "image": "Young Slavic villagers wearing masks made of fur and straw, one with a goat mask, walk from house to house through the snowy hillfort at night with a torch, singing; the main character walks with them, singing along happily.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý pan, sníh, záře pochodně."
+   }
+  },
+  {
+   "id": "S22",
+   "part": "Štědrý večer",
+   "narration": "A teď to hlavní. Štědrovečerní večeře. Jenže před velkými svátky se drží půst. Celý den skoro nic. Takže jestli máš hlad, musíš vydržet do večera.",
+   "image": "Inside the house the main character holds his stomach and stares hungrily at a smoked ham hanging from the roof beam, while an older Slavic woman with a headscarf wags her finger at him with a playful smile.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom."
+   }
+  },
+  {
+   "id": "S23",
+   "part": "Štědrý večer",
+   "narration": "Na stole je postní jídlo. Kaše z jáhel, placky, hrách, sušená jablka a švestky, ořechy a med. A k pití medovina nebo pivo.",
+   "image": "Christmas Eve dinner inside the warm house: a wooden table with a bowl of millet porridge, flat breads, a pot of peas, dried apples and plums, walnuts, a jar of honey and wooden mugs, lit by a candle; the Slavic family and the main character eat together, smiling.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Svíčka, pomalý zoom."
+   }
+  },
+  {
+   "id": "S24",
+   "part": "Štědrý večer",
+   "narration": "Kapr? Ten tu není. Ryby se sice jedí, hlavně z řeky, ale kapr se stane vánoční klasikou až o mnoho set let později. A bramborový salát taky ne. Brambory pořád nikde.",
+   "image": "On a snowy river bank a Slavic fisherman shows a wicker basket full of various river fish; the main character searches through the basket with a confused face, looking for something he cannot find; ice on the river.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý pan."
+   }
+  },
+  {
+   "id": "S25",
+   "part": "Štědrý večer",
+   "narration": "Na Boží hod se pak hoduje. Pečené maso, hlavně vepřové, chléb, sýr a med. Po celém dni půstu nejlepší jídlo, jaké sis mohl přát.",
+   "image": "Christmas Day feast in the prince's large wooden hall: tables with roasted pork, bread, cheese and honey, people laughing and raising wooden cups, a fire burning; the main character sits among them with a full plate, very happy.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Záře ohně."
+   }
+  },
+  {
+   "id": "S26",
+   "part": "Co tu chybí",
+   "narration": "A stromeček? Ten tu nemá nikdo. První vánoční stromek v Čechách postavil až v roce 1812 ředitel pražského Stavovského divadla. Skoro tisíc let po tobě.",
+   "image": "In a snowy forest the main character ties a small straw decoration onto a little spruce tree, smiling; two Slavic villagers with axes behind him watch him, scratching their heads, puzzled.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom, sníh."
+   }
+  },
+  {
+   "id": "S27",
+   "part": "Co tu chybí",
+   "narration": "Dárky taky nečekej. Žádný Ježíšek, žádný Santa. Ty přijdou až mnohem později. Tady je dárkem teplo, jídlo a to, že přežiješ zimu.",
+   "image": "Inside the house the main character kneels and hopefully looks under a wooden bench for presents, finding only straw and a sleeping cat; the Slavic family behind him laughs kindly.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom."
+   }
+  },
+  {
+   "id": "S28",
+   "part": "Co tu chybí",
+   "narration": "A cukroví? Cukr tu nikdo nezná. Sladí se medem. Ale medové placky s ořechy jsou tak dobré, že zapomeneš i na vanilkové rohlíčky.",
+   "image": "A Slavic woman takes warm round honey flatbreads with walnuts out of the glowing stone oven on a wooden paddle; the main character takes a bite of one with a delighted face.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Záře pece, pára."
+   }
+  },
+  {
+   "id": "S29",
+   "part": "Nebezpečí",
+   "narration": "Jenže zima není jen romantika. Když dojdou zásoby, přichází hlad. A do jara je ještě daleko. Proto se tu každé zrno počítá.",
+   "image": "In a dim storage hut a Slavic man looks worried into an almost empty large clay storage jar of grain; snow outside the door; the main character looks into the jar too, worried.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý zoom."
+   }
+  },
+  {
+   "id": "S30",
+   "part": "Nebezpečí",
+   "narration": "A pak politika. Franský král nesnáší, že se Morava osamostatňuje. Hned příští rok přitáhne s vojskem a Rostislav se mu musí podrobit.",
+   "image": "A Frankish army of armored horsemen with banners and spears approaches the snowy hillfort across a field; Moravian warriors with spears and round wooden shields stand on the wooden walls; the main character peeks over the wall, worried.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý pan, sníh."
+   }
+  },
+  {
+   "id": "S31",
+   "part": "Nebezpečí",
+   "narration": "A nejhorší je obchod s lidmi. Zajatci z válek se prodávají jako otroci, často až do Benátek. Tohle později potká i některé Metodějovy žáky.",
+   "image": "On a winter road a merchant on a horse leads a sad line of captives with roped hands toward the south; the main character watches from behind a tree, shocked; gloomy grey sky.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý pan."
+   }
+  },
+  {
+   "id": "S32",
+   "part": "Konec",
+   "narration": "A jak to skončí? Velká Morava vydrží jen asi sedmdesát let. Kolem roku 906 se rozpadne pod nájezdy Maďarů. Ale písmo a jazyk, které sem bratři přinesli, přežijí. Jejich žáci odejdou do Bulharska a tam vznikne cyrilice, kterou se dnes píše třeba v Bulharsku, Srbsku nebo na Ukrajině.",
+   "image": "Several disciples in dark robes carry books in their arms and walk away along a winding road toward distant mountains in the south-east under a sunrise sky; the old hillfort stands small on the horizon behind them; the main character waves goodbye to them.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Pomalý pan."
+   }
+  },
+  {
+   "id": "S33",
+   "part": "Verdikt",
+   "narration": "Takže, přežil bys Vánoce na Velké Moravě? Nejspíš ano. Máš kožich, teplou pec a lidi, kteří se o tebe postarali. Jen si musíš zvyknout na půst.",
+   "image": "Three-panel composition (assembled in Remotion from other scenes).",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Tři panely z obrázků S11, S23, S29; nad ně „1. DEN / ŠTĚDRÝ VEČER / KONEC ZIMY“ v Remotionu."
+   }
+  },
+  {
+   "id": "S34",
+   "part": "Verdikt",
+   "narration": "Jen ty Vánoce, které znáš, bys tu nenašel. Žádný stromeček, žádný kapr, žádné dárky. Ale našel bys to, z čeho dnešní Vánoce vyrostly. Slunovrat, koledy, první modlitby v řeči, které rozumíš. A lidi u jednoho stolu.",
+   "image": "A cozy Christmas evening inside the warm sunken house: the main character in his fur cloak sits with the Slavic family at a wooden table lit by candles and the glowing oven, everyone smiling at each other; through the small open door snow is falling outside in the blue night.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Svíčky, záře, sníh za dveřmi."
+   }
+  },
+  {
+   "id": "S35",
+   "part": "Závěr",
+   "narration": "Kam tě záblesk hodí příště? Napiš mi do komentářů, do jaké doby bys chtěl. A já ti přeju krásné Vánoce. Tentokrát i se stromečkem.",
+   "image": "Snowy evening outside the hillfort: the main character in the fur cloak waves goodbye, a soft white glow starting to appear around him; the older Slavic woman with a headscarf and a child wave back at him from the gate.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Záře a záblesk, nápis Krásné Vánoce."
+   }
+  },
+  {
+   "id": "S36",
+   "part": "Závěr",
+   "narration": "A jestli se ti video líbilo, dej like a odběr. Kníže Rostislav by ti za to dal stříbrný gombík.",
+   "image": "The main character stands in the center on a plain warm paper background with a few falling snowflakes, wearing a fur cloak over his orange hoodie, smiling and giving a big thumbs-up with one hand and waving with the other; plenty of empty space on both sides for buttons to be added later.",
+   "motion": {
+    "type": "remotion",
+    "prompt": "Tlačítka v Remotionu."
+   }
+  }
+ ]
+}
