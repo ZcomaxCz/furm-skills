@@ -10,15 +10,15 @@ Záblesk tě odnesl od Keltů rovnou do sněhu. Prosinec roku 863, hradiště Mi
 Kapitoly:
 0:00 Úvod
 0:43 Kde to jsi
-1:33 Hradiště
-2:20 Lidé
-3:02 Vánoce
-4:26 Štědrý večer
-5:16 Co tu chybí
-5:51 Nebezpečí
-6:22 Konec
-6:43 Verdikt
-7:12 Závěr
+1:45 Hradiště
+2:41 Lidé
+3:31 Vánoce
+5:03 Štědrý večer
+5:56 Co tu chybí
+6:31 Nebezpečí
+7:05 Konec
+7:34 Verdikt
+8:03 Závěr
 
 Krásné Vánoce!
 

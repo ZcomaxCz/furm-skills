@@ -21,31 +21,31 @@
   {
    "source": "src-zima",
    "start": 0,
-   "end": 182.38,
+   "end": 210.56,
    "id": "t1"
   },
   {
    "source": "src-svatek",
-   "start": 182.38,
-   "end": 265.65,
+   "start": 210.56,
+   "end": 302.95,
    "id": "t2"
   },
   {
    "source": "src-zima",
-   "start": 265.65,
-   "end": 350.93,
+   "start": 302.95,
+   "end": 390.8,
    "id": "t3"
   },
   {
    "source": "src-napeti",
-   "start": 350.93,
-   "end": 381.79,
+   "start": 390.8,
+   "end": 424.68,
    "id": "t4"
   },
   {
    "source": "src-svatek",
-   "start": 381.79,
-   "end": 448.66,
+   "start": 424.68,
+   "end": 499.14,
    "id": "t5"
   }
  ]

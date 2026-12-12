@@ -71,7 +71,7 @@
   {
    "id": "S05",
    "part": "Kde to jsi",
-   "narration": "Vládne tu kníže Rostislav. A má velký problém. Ze západu tlačí Frankové a jejich kněží tu kážou latinsky. Tomu tady skoro nikdo nerozumí.",
+   "narration": "Vládne tu kníže Rostislav. A má velký problém. Ze západu tlačí Frankové a jejich kněží tu kážou latinsky. Tomu tady skoro nikdo nerozumí. A nechce, aby jeho zemi řídili bavorští biskupové.",
    "image": "A Slavic prince in a rich fur-trimmed cloak with shiny round golden buttons sits on a carved wooden throne in a timber hall, frowning; at the door two Frankish priests in Latin church robes hold a big book; the main character stands at the side of the hall, listening.",
    "motion": {
     "type": "remotion",
@@ -91,7 +91,7 @@
   {
    "id": "S07",
    "part": "Kde to jsi",
-   "narration": "A císař pošle dva bratry ze Soluně. Konstantina, kterému dnes říkáme Cyril, a Metoděje. Na Moravu dorazili v roce 863. Takže tyhle Vánoce tu budou slavit nejspíš poprvé.",
+   "narration": "A císař pošle dva bratry ze Soluně. Konstantina, kterému dnes říkáme Cyril, a Metoděje. Na Moravu dorazili v roce 863. Takže tyhle Vánoce tu budou slavit nejspíš poprvé. Konstantinovi se říkalo Filozof. Mluvil řadou jazyků a už předtím jel s posláním až k Chazarům, daleko na východ.",
    "image": "Two brothers in dark Byzantine monk robes arrive at the snowy hillfort gate: the younger one slim, holding a book, the older one with a short beard and a walking staff; Slavs welcome them with a round loaf of bread; the main character stands by the gate and waves at them.",
    "motion": {
     "type": "remotion",
@@ -111,7 +111,7 @@
   {
    "id": "S09",
    "part": "Hradiště",
-   "narration": "A uvnitř? Kníže tu má palác a archeologové tu našli nejméně dvanáct kostelů. V devátém století, uprostřed bažin. Na tu dobu skoro velkoměsto.",
+   "narration": "A uvnitř? Kníže tu má palác a archeologové tu našli nejméně dvanáct kostelů. V devátém století, uprostřed bažin. Na tu dobu skoro velkoměsto. Kolem kostelů odkryli archeologové tisíce hrobů. Šperky, meče, ostruhy. Tady žila bohatá elita celé říše.",
    "image": "Inside the hillfort on a snowy day: a large wooden prince's palace, several small white plastered stone churches with round apses, snow on the roofs, people in fur coats walking along paths; the main character looks up at the churches, amazed.",
    "motion": {
     "type": "remotion",
@@ -151,7 +151,7 @@
   {
    "id": "S13",
    "part": "Lidé",
-   "narration": "Tvoje oranžová mikina tu ale svítí jako pochodeň. Lidé nosí lněné košile, vlněné pláště a kožichy. A bohatí se chlubí gombíky. To jsou kulaté stříbrné a zlaté ozdobné knoflíky, typické pro Velkou Moravu.",
+   "narration": "Tvoje oranžová mikina tu ale svítí jako pochodeň. Lidé nosí lněné košile, vlněné pláště a kožichy. A bohatí se chlubí gombíky. To jsou kulaté stříbrné a zlaté ozdobné knoflíky, typické pro Velkou Moravu. Archeologové jich našli stovky a některé jsou zdobené tak jemně, že by se neztratily ani v dnešním klenotnictví.",
    "image": "Slavic villagers in linen shirts, woolen cloaks and fur coats look in surprise at the main character's bright orange hoodie; a rich man in a fine cloak proudly shows off the shiny round silver and gold ornamental buttons on his clothes.",
    "motion": {
     "type": "remotion",
@@ -191,7 +191,7 @@
   {
    "id": "S17",
    "part": "Vánoce",
-   "narration": "Konstantin proto vymyslel úplně nové písmo. Hlaholici. Speciálně pro slovanský jazyk. A s bratrem přeložili do slovanštiny bohoslužebné knihy.",
+   "narration": "Konstantin proto vymyslel úplně nové písmo. Hlaholici. Speciálně pro slovanský jazyk. A s bratrem přeložili do slovanštiny bohoslužebné knihy. Má skoro čtyřicet písmen. A právě tady, na Moravě, tak vzniká první slovanská literatura.",
    "image": "By candlelight at a wooden table the younger monk writes rows of curly abstract symbols with a quill on parchment, the older monk with a short beard watches beside him; the main character looks over his shoulder in wonder. The symbols are decorative shapes, not readable letters.",
    "motion": {
     "type": "remotion",
@@ -211,7 +211,7 @@
   {
    "id": "S19",
    "part": "Vánoce",
-   "narration": "Jenže staré zvyky nezmizí ze dne na den. Slované odjakživa slaví zimní slunovrat. Nejdelší noc v roce. Od té chvíle se den zase prodlužuje a slunce se vrací.",
+   "narration": "Jenže staré zvyky nezmizí ze dne na den. Slované odjakživa slaví zimní slunovrat. Nejdelší noc v roce. Od té chvíle se den zase prodlužuje a slunce se vrací. A není náhoda, že Vánoce leží jen pár dní po něm.",
    "image": "Winter solstice night: Slavic villagers stand around a big bonfire on a snowy hill under a starry sky, sparks flying up; the main character warms himself among them.",
    "motion": {
     "type": "remotion",
@@ -271,7 +271,7 @@
   {
    "id": "S25",
    "part": "Štědrý večer",
-   "narration": "Na Boží hod se pak hoduje. Pečené maso, hlavně vepřové, chléb, sýr a med. Po celém dni půstu nejlepší jídlo, jaké sis mohl přát.",
+   "narration": "Na Boží hod se pak hoduje. Pečené maso, hlavně vepřové, chléb, sýr a med. Po celém dni půstu nejlepší jídlo, jaké sis mohl přát. A bohatí si k tomu dopřejí i zvěřinu z knížecích lovů.",
    "image": "Christmas Day feast in the prince's large wooden hall: tables with roasted pork, bread, cheese and honey, people laughing and raising wooden cups, a fire burning; the main character sits among them with a full plate, very happy.",
    "motion": {
     "type": "remotion",
@@ -311,7 +311,7 @@
   {
    "id": "S29",
    "part": "Nebezpečí",
-   "narration": "Jenže zima není jen romantika. Když dojdou zásoby, přichází hlad. A do jara je ještě daleko. Proto se tu každé zrno počítá.",
+   "narration": "Jenže zima není jen romantika. Když dojdou zásoby, přichází hlad. A do jara je ještě daleko. Proto se tu každé zrno počítá. Stačí jedna špatná úroda a z Vánoc je boj o přežití.",
    "image": "In a dim storage hut a Slavic man looks worried into an almost empty large clay storage jar of grain; snow outside the door; the main character looks into the jar too, worried.",
    "motion": {
     "type": "remotion",
@@ -341,7 +341,7 @@
   {
    "id": "S32",
    "part": "Konec",
-   "narration": "A jak to skončí? Velká Morava vydrží jen asi sedmdesát let. Kolem roku 906 se rozpadne pod nájezdy Maďarů. Ale písmo a jazyk, které sem bratři přinesli, přežijí. Jejich žáci odejdou do Bulharska a tam vznikne cyrilice, kterou se dnes píše třeba v Bulharsku, Srbsku nebo na Ukrajině.",
+   "narration": "A jak to skončí? Velká Morava vydrží jen asi sedmdesát let. Kolem roku 906 se rozpadne pod nájezdy Maďarů. Ale písmo a jazyk, které sem bratři přinesli, přežijí. Jejich žáci odejdou do Bulharska a tam vznikne cyrilice, kterou se dnes píše třeba v Bulharsku, Srbsku nebo na Ukrajině. A na Cyrila a Metoděje nezapomeneme ani dnes. Pátého července mají v Česku i na Slovensku státní svátek.",
    "image": "Several disciples in dark robes carry books in their arms and walk away along a winding road toward distant mountains in the south-east under a sunrise sky; the old hillfort stands small on the horizon behind them; the main character waves goodbye to them.",
    "motion": {
     "type": "remotion",

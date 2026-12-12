@@ -6,22 +6,22 @@
 - Vánoce před 1 160 lety: žádný stromeček, žádný kapr
 - Přežil bys Vánoce v 9. století?
 
-**Rozsah:** 36 scén, 964 slov, 5542 znaků narace, délka 7:29.
+**Rozsah:** 36 scén, 1089 slov, 6279 znaků narace, délka 8:19.
 
 ## Kapitoly (do popisu videa)
 
 ```
 0:00 Úvod
 0:43 Kde to jsi
-1:33 Hradiště
-2:20 Lidé
-3:02 Vánoce
-4:26 Štědrý večer
-5:16 Co tu chybí
-5:51 Nebezpečí
-6:22 Konec
-6:43 Verdikt
-7:12 Závěr
+1:45 Hradiště
+2:41 Lidé
+3:31 Vánoce
+5:03 Štědrý večer
+5:56 Co tu chybí
+6:31 Nebezpečí
+7:05 Konec
+7:34 Verdikt
+8:03 Závěr
 ```
 
 ## Úvod
@@ -54,43 +54,43 @@ Velká Morava je první velký stát západních Slovanů. Leží hlavně na dne
 
 ### S05 · 0:56
 
-Vládne tu kníže Rostislav. A má velký problém. Ze západu tlačí Frankové a jejich kněží tu kážou latinsky. Tomu tady skoro nikdo nerozumí.
+Vládne tu kníže Rostislav. A má velký problém. Ze západu tlačí Frankové a jejich kněží tu kážou latinsky. Tomu tady skoro nikdo nerozumí. A nechce, aby jeho zemi řídili bavorští biskupové.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S06 · 1:07
+### S06 · 1:12
 
 Tak Rostislav udělá chytrý tah. Pošle posly až do Konstantinopole, k byzantskému císaři. A požádá ho o učitele, kteří budou lidi učit v jejich vlastním jazyce.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S07 · 1:18
+### S07 · 1:23
 
-A císař pošle dva bratry ze Soluně. Konstantina, kterému dnes říkáme Cyril, a Metoděje. Na Moravu dorazili v roce 863. Takže tyhle Vánoce tu budou slavit nejspíš poprvé.
+A císař pošle dva bratry ze Soluně. Konstantina, kterému dnes říkáme Cyril, a Metoděje. Na Moravu dorazili v roce 863. Takže tyhle Vánoce tu budou slavit nejspíš poprvé. Konstantinovi se říkalo Filozof. Mluvil řadou jazyků a už předtím jel s posláním až k Chazarům, daleko na východ.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
 ## Hradiště
 
-### S08 · 1:33
+### S08 · 1:45
 
 Tohle hradiště jsou Mikulčice, jedno z hlavních center celé říše. Leží na ostrovech mezi rameny řeky Moravy. Kolem vede silná hradba ze dřeva, kamene a hlíny.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S09 · 1:45
+### S09 · 1:57
 
-A uvnitř? Kníže tu má palác a archeologové tu našli nejméně dvanáct kostelů. V devátém století, uprostřed bažin. Na tu dobu skoro velkoměsto.
+A uvnitř? Kníže tu má palác a archeologové tu našli nejméně dvanáct kostelů. V devátém století, uprostřed bažin. Na tu dobu skoro velkoměsto. Kolem kostelů odkryli archeologové tisíce hrobů. Šperky, meče, ostruhy. Tady žila bohatá elita celé říše.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S10 · 1:57
+### S10 · 2:17
 
 Obyčejní lidé ale v paláci nebydlí. Žijí v malých domech zapuštěných do země. Uvnitř kamenná pec v rohu, lavice, kožešiny a kouř, který odchází, kudy se mu zachce.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S11 · 2:10
+### S11 · 2:30
 
 V zimě je to ale výhoda. Země kolem drží teplo. Sedneš si k peci, natáhneš ruce a poprvé za celý den necítíš prsty jako rampouchy.
 
@@ -98,19 +98,19 @@ V zimě je to ale výhoda. Země kolem drží teplo. Sedneš si k peci, natáhne
 
 ## Lidé
 
-### S12 · 2:20
+### S12 · 2:41
 
 Domluvit se bude o něco jednodušší než u Keltů. Lidé tu mluví slovansky, jazykem, ze kterého jednou vznikne čeština a slovenština. Pár slov poznáš. Voda, chléb, bratr, zima.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S13 · 2:36
+### S13 · 2:56
 
-Tvoje oranžová mikina tu ale svítí jako pochodeň. Lidé nosí lněné košile, vlněné pláště a kožichy. A bohatí se chlubí gombíky. To jsou kulaté stříbrné a zlaté ozdobné knoflíky, typické pro Velkou Moravu.
+Tvoje oranžová mikina tu ale svítí jako pochodeň. Lidé nosí lněné košile, vlněné pláště a kožichy. A bohatí se chlubí gombíky. To jsou kulaté stříbrné a zlaté ozdobné knoflíky, typické pro Velkou Moravu. Archeologové jich našli stovky a některé jsou zdobené tak jemně, že by se neztratily ani v dnešním klenotnictví.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S14 · 2:51
+### S14 · 3:19
 
 Jedna starší žena se na tebe podívá, zavrtí hlavou a hodí ti přes ramena kožich. Prý abys nezmrzl ještě před svátky. Tak to je tvůj první vánoční dárek.
 
@@ -118,43 +118,43 @@ Jedna starší žena se na tebe podívá, zavrtí hlavou a hodí ti přes ramena
 
 ## Vánoce
 
-### S15 · 3:02
+### S15 · 3:31
 
 A teď ty Vánoce. Slovo Vánoce tu ještě nikdo nezná. Do češtiny se dostane až později z němčiny, ze slova pro svaté noci.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S16 · 3:11
+### S16 · 3:39
 
 Křesťanství tu už znají. Franští kněží tu křtí lidi už léta. Jenže mše jsou v latině a lidé v kostele jen stojí a nerozumí ani slovo.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S17 · 3:22
+### S17 · 3:50
 
-Konstantin proto vymyslel úplně nové písmo. Hlaholici. Speciálně pro slovanský jazyk. A s bratrem přeložili do slovanštiny bohoslužebné knihy.
+Konstantin proto vymyslel úplně nové písmo. Hlaholici. Speciálně pro slovanský jazyk. A s bratrem přeložili do slovanštiny bohoslužebné knihy. Má skoro čtyřicet písmen. A právě tady, na Moravě, tak vzniká první slovanská literatura.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S18 · 3:33
+### S18 · 4:09
 
 Takže o těchhle Vánocích se může stát něco, co tu ještě nikdo nezažil. Bohoslužba ve slovanském jazyce. Lidé najednou rozumí, o čem se v kostele mluví. A ty taky. Aspoň trochu.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S19 · 3:47
+### S19 · 4:22
 
-Jenže staré zvyky nezmizí ze dne na den. Slované odjakživa slaví zimní slunovrat. Nejdelší noc v roce. Od té chvíle se den zase prodlužuje a slunce se vrací.
+Jenže staré zvyky nezmizí ze dne na den. Slované odjakživa slaví zimní slunovrat. Nejdelší noc v roce. Od té chvíle se den zase prodlužuje a slunce se vrací. A není náhoda, že Vánoce leží jen pár dní po něm.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S20 · 4:00
+### S20 · 4:38
 
 Na Slovensku se tomuhle času dlouho říkalo Kračún. A Maďaři dodnes Vánocům říkají karácsony. Slovem, které si nejspíš půjčili právě od Slovanů.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S21 · 4:12
+### S21 · 4:49
 
 A koleda? To slovo pochází z latinského kalendae, tak Římané říkali prvnímu dni v měsíci. Ale obcházet domy, zpívat a přát hojnost, to je v Evropě zvyk hodně starý.
 
@@ -162,45 +162,45 @@ A koleda? To slovo pochází z latinského kalendae, tak Římané říkali prvn
 
 ## Štědrý večer
 
-### S22 · 4:26
+### S22 · 5:03
 
 A teď to hlavní. Štědrovečerní večeře. Jenže před velkými svátky se drží půst. Celý den skoro nic. Takže jestli máš hlad, musíš vydržet do večera.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S23 · 4:37
+### S23 · 5:15
 
 Na stole je postní jídlo. Kaše z jáhel, placky, hrách, sušená jablka a švestky, ořechy a med. A k pití medovina nebo pivo.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S24 · 4:48
+### S24 · 5:26
 
 Kapr? Ten tu není. Ryby se sice jedí, hlavně z řeky, ale kapr se stane vánoční klasikou až o mnoho set let později. A bramborový salát taky ne. Brambory pořád nikde.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S25 · 5:04
+### S25 · 5:42
 
-Na Boží hod se pak hoduje. Pečené maso, hlavně vepřové, chléb, sýr a med. Po celém dni půstu nejlepší jídlo, jaké sis mohl přát.
+Na Boží hod se pak hoduje. Pečené maso, hlavně vepřové, chléb, sýr a med. Po celém dni půstu nejlepší jídlo, jaké sis mohl přát. A bohatí si k tomu dopřejí i zvěřinu z knížecích lovů.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
 ## Co tu chybí
 
-### S26 · 5:16
+### S26 · 5:56
 
 A stromeček? Ten tu nemá nikdo. První vánoční stromek v Čechách postavil až v roce 1812 ředitel pražského Stavovského divadla. Skoro tisíc let po tobě.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S27 · 5:29
+### S27 · 6:09
 
 Dárky taky nečekej. Žádný Ježíšek, žádný Santa. Ty přijdou až mnohem později. Tady je dárkem teplo, jídlo a to, že přežiješ zimu.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S28 · 5:40
+### S28 · 6:20
 
 A cukroví? Cukr tu nikdo nezná. Sladí se medem. Ale medové placky s ořechy jsou tak dobré, že zapomeneš i na vanilkové rohlíčky.
 
@@ -208,19 +208,19 @@ A cukroví? Cukr tu nikdo nezná. Sladí se medem. Ale medové placky s ořechy 
 
 ## Nebezpečí
 
-### S29 · 5:51
+### S29 · 6:31
 
-Jenže zima není jen romantika. Když dojdou zásoby, přichází hlad. A do jara je ještě daleko. Proto se tu každé zrno počítá.
+Jenže zima není jen romantika. Když dojdou zásoby, přichází hlad. A do jara je ještě daleko. Proto se tu každé zrno počítá. Stačí jedna špatná úroda a z Vánoc je boj o přežití.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S30 · 6:01
+### S30 · 6:44
 
 A pak politika. Franský král nesnáší, že se Morava osamostatňuje. Hned příští rok přitáhne s vojskem a Rostislav se mu musí podrobit.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S31 · 6:12
+### S31 · 6:55
 
 A nejhorší je obchod s lidmi. Zajatci z válek se prodávají jako otroci, často až do Benátek. Tohle později potká i některé Metodějovy žáky.
 
@@ -228,21 +228,21 @@ A nejhorší je obchod s lidmi. Zajatci z válek se prodávají jako otroci, ča
 
 ## Konec
 
-### S32 · 6:22
+### S32 · 7:05
 
-A jak to skončí? Velká Morava vydrží jen asi sedmdesát let. Kolem roku 906 se rozpadne pod nájezdy Maďarů. Ale písmo a jazyk, které sem bratři přinesli, přežijí. Jejich žáci odejdou do Bulharska a tam vznikne cyrilice, kterou se dnes píše třeba v Bulharsku, Srbsku nebo na Ukrajině.
+A jak to skončí? Velká Morava vydrží jen asi sedmdesát let. Kolem roku 906 se rozpadne pod nájezdy Maďarů. Ale písmo a jazyk, které sem bratři přinesli, přežijí. Jejich žáci odejdou do Bulharska a tam vznikne cyrilice, kterou se dnes píše třeba v Bulharsku, Srbsku nebo na Ukrajině. A na Cyrila a Metoděje nezapomeneme ani dnes. Pátého července mají v Česku i na Slovensku státní svátek.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
 ## Verdikt
 
-### S33 · 6:43
+### S33 · 7:34
 
 Takže, přežil bys Vánoce na Velké Moravě? Nejspíš ano. Máš kožich, teplou pec a lidi, kteří se o tebe postarali. Jen si musíš zvyknout na půst.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S34 · 6:56
+### S34 · 7:46
 
 Jen ty Vánoce, které znáš, bys tu nenašel. Žádný stromeček, žádný kapr, žádné dárky. Ale našel bys to, z čeho dnešní Vánoce vyrostly. Slunovrat, koledy, první modlitby v řeči, které rozumíš. A lidi u jednoho stolu.
 
@@ -250,13 +250,13 @@ Jen ty Vánoce, které znáš, bys tu nenašel. Žádný stromeček, žádný ka
 
 ## Závěr
 
-### S35 · 7:12
+### S35 · 8:03
 
 Kam tě záblesk hodí příště? Napiš mi do komentářů, do jaké doby bys chtěl. A já ti přeju krásné Vánoce. Tentokrát i se stromečkem.
 
 *Obraz:* 🖼️ obrázek + pohyb v Remotionu
 
-### S36 · 7:22
+### S36 · 8:13
 
 A jestli se ti video líbilo, dej like a odběr. Kníže Rostislav by ti za to dal stříbrný gombík.
 

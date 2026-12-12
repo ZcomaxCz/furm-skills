@@ -74,7 +74,7 @@ Create a 16:9 landscape illustration. Use the orange-hoodie character from the a
 
 ### S05 · Kde to jsi · 🖼️ Remotion
 
-> Vládne tu kníže Rostislav. A má velký problém. Ze západu tlačí Frankové a jejich kněží tu kážou latinsky. Tomu tady skoro nikdo nerozumí.
+> Vládne tu kníže Rostislav. A má velký problém. Ze západu tlačí Frankové a jejich kněží tu kážou latinsky. Tomu tady skoro nikdo nerozumí. A nechce, aby jeho zemi řídili bavorští biskupové.
 
 **Obrázek:**
 
@@ -98,7 +98,7 @@ Create a 16:9 landscape illustration. Use the orange-hoodie character from the a
 
 ### S07 · Kde to jsi · 🖼️ Remotion
 
-> A císař pošle dva bratry ze Soluně. Konstantina, kterému dnes říkáme Cyril, a Metoděje. Na Moravu dorazili v roce 863. Takže tyhle Vánoce tu budou slavit nejspíš poprvé.
+> A císař pošle dva bratry ze Soluně. Konstantina, kterému dnes říkáme Cyril, a Metoděje. Na Moravu dorazili v roce 863. Takže tyhle Vánoce tu budou slavit nejspíš poprvé. Konstantinovi se říkalo Filozof. Mluvil řadou jazyků a už předtím jel s posláním až k Chazarům, daleko na východ.
 
 **Obrázek:**
 
@@ -122,7 +122,7 @@ Create a 16:9 landscape illustration. Use the orange-hoodie character from the a
 
 ### S09 · Hradiště · 🖼️ Remotion
 
-> A uvnitř? Kníže tu má palác a archeologové tu našli nejméně dvanáct kostelů. V devátém století, uprostřed bažin. Na tu dobu skoro velkoměsto.
+> A uvnitř? Kníže tu má palác a archeologové tu našli nejméně dvanáct kostelů. V devátém století, uprostřed bažin. Na tu dobu skoro velkoměsto. Kolem kostelů odkryli archeologové tisíce hrobů. Šperky, meče, ostruhy. Tady žila bohatá elita celé říše.
 
 **Obrázek:**
 
@@ -170,7 +170,7 @@ Create a 16:9 landscape illustration. Use the orange-hoodie character from the a
 
 ### S13 · Lidé · 🖼️ Remotion
 
-> Tvoje oranžová mikina tu ale svítí jako pochodeň. Lidé nosí lněné košile, vlněné pláště a kožichy. A bohatí se chlubí gombíky. To jsou kulaté stříbrné a zlaté ozdobné knoflíky, typické pro Velkou Moravu.
+> Tvoje oranžová mikina tu ale svítí jako pochodeň. Lidé nosí lněné košile, vlněné pláště a kožichy. A bohatí se chlubí gombíky. To jsou kulaté stříbrné a zlaté ozdobné knoflíky, typické pro Velkou Moravu. Archeologové jich našli stovky a některé jsou zdobené tak jemně, že by se neztratily ani v dnešním klenotnictví.
 
 **Obrázek:**
 
@@ -218,7 +218,7 @@ Create a 16:9 landscape illustration. Use the orange-hoodie character from the a
 
 ### S17 · Vánoce · 🖼️ Remotion
 
-> Konstantin proto vymyslel úplně nové písmo. Hlaholici. Speciálně pro slovanský jazyk. A s bratrem přeložili do slovanštiny bohoslužebné knihy.
+> Konstantin proto vymyslel úplně nové písmo. Hlaholici. Speciálně pro slovanský jazyk. A s bratrem přeložili do slovanštiny bohoslužebné knihy. Má skoro čtyřicet písmen. A právě tady, na Moravě, tak vzniká první slovanská literatura.
 
 **Obrázek:**
 
@@ -242,7 +242,7 @@ Create a 16:9 landscape illustration. Use the orange-hoodie character from the a
 
 ### S19 · Vánoce · 🖼️ Remotion
 
-> Jenže staré zvyky nezmizí ze dne na den. Slované odjakživa slaví zimní slunovrat. Nejdelší noc v roce. Od té chvíle se den zase prodlužuje a slunce se vrací.
+> Jenže staré zvyky nezmizí ze dne na den. Slované odjakživa slaví zimní slunovrat. Nejdelší noc v roce. Od té chvíle se den zase prodlužuje a slunce se vrací. A není náhoda, že Vánoce leží jen pár dní po něm.
 
 **Obrázek:**
 
@@ -314,7 +314,7 @@ Create a 16:9 landscape illustration. Use the orange-hoodie character from the a
 
 ### S25 · Štědrý večer · 🖼️ Remotion
 
-> Na Boží hod se pak hoduje. Pečené maso, hlavně vepřové, chléb, sýr a med. Po celém dni půstu nejlepší jídlo, jaké sis mohl přát.
+> Na Boží hod se pak hoduje. Pečené maso, hlavně vepřové, chléb, sýr a med. Po celém dni půstu nejlepší jídlo, jaké sis mohl přát. A bohatí si k tomu dopřejí i zvěřinu z knížecích lovů.
 
 **Obrázek:**
 
@@ -362,7 +362,7 @@ Create a 16:9 landscape illustration. Use the orange-hoodie character from the a
 
 ### S29 · Nebezpečí · 🖼️ Remotion
 
-> Jenže zima není jen romantika. Když dojdou zásoby, přichází hlad. A do jara je ještě daleko. Proto se tu každé zrno počítá.
+> Jenže zima není jen romantika. Když dojdou zásoby, přichází hlad. A do jara je ještě daleko. Proto se tu každé zrno počítá. Stačí jedna špatná úroda a z Vánoc je boj o přežití.
 
 **Obrázek:**
 
@@ -398,7 +398,7 @@ Create a 16:9 landscape illustration. Use the orange-hoodie character from the a
 
 ### S32 · Konec · 🖼️ Remotion
 
-> A jak to skončí? Velká Morava vydrží jen asi sedmdesát let. Kolem roku 906 se rozpadne pod nájezdy Maďarů. Ale písmo a jazyk, které sem bratři přinesli, přežijí. Jejich žáci odejdou do Bulharska a tam vznikne cyrilice, kterou se dnes píše třeba v Bulharsku, Srbsku nebo na Ukrajině.
+> A jak to skončí? Velká Morava vydrží jen asi sedmdesát let. Kolem roku 906 se rozpadne pod nájezdy Maďarů. Ale písmo a jazyk, které sem bratři přinesli, přežijí. Jejich žáci odejdou do Bulharska a tam vznikne cyrilice, kterou se dnes píše třeba v Bulharsku, Srbsku nebo na Ukrajině. A na Cyrila a Metoděje nezapomeneme ani dnes. Pátého července mají v Česku i na Slovensku státní svátek.
 
 **Obrázek:**
 
