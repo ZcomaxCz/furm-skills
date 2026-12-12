@@ -205,11 +205,11 @@ const Overlay5: React.FC<{ id: string; frames: number }> = ({ id, frames }) => {
       case "S16": return <Candle x="14%" y="35%" r={14} />;
       case "S17": return (
         <>
-          <Candle x="28%" y="38%" />
+          <Candle x="80%" y="46%" />
           <Caption text="Hlaholice" delay={40} />
         </>
       );
-      case "S18": return <Candle x="12%" y="42%" r={18} />;
+      case "S18": return <Candle x="8%" y="45%" r={16} />;
       case "S19": return (
         <>
           <FireGlow x="50%" y="65%" w={25} h={30} />
