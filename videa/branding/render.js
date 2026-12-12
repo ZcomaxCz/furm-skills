@@ -84,6 +84,8 @@ const shortThumb = ({ bg, top, bottom, shift = -230, size = 150 }) => `
 const safe = (inner) => inner.replace('<div style="position:absolute;left:507px', '<div style="position:absolute;left:507px;top:508px;width:1546px;height:423px;outline:6px dashed #0f0;z-index:9"></div><div style="position:absolute;left:507px');
 
 const jobs = [
+  ["nahled-velka-morava.png", 1280, 720, thumb({ bg: "nahled-zaklad-ep5-S01.png", big: "PŘEŽIL BYS?", badge: "VÁNOCE 863" })],
+  ["nahled-velka-morava-B.png", 1280, 720, thumbB({ bg: "nahled-zaklad-ep5-S26.png", big: "BEZ STROMEČKU", badge: "VÁNOCE 863" })],
   ["nahled-keltove.png", 1280, 720, thumb({ bg: "nahled-zaklad-ep4-S15.png", big: "PŘEŽIL BYS?", badge: "KELTOVÉ" })],
   ["nahled-keltove-B.png", 1280, 720, thumbB({ bg: "nahled-zaklad-ep4-S20.png", big: "ZLATO Z DUHY", badge: "KELTOVÉ" })],
   ["nahled-e4-short-1-bohemia.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-ep4-S05.png", top: "PROČ<br>BOHEMIA?", bottom: "KELTOVÉ", shift: -350 })],
