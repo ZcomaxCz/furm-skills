@@ -86,6 +86,13 @@ const safe = (inner) => inner.replace('<div style="position:absolute;left:507px'
 const jobs = [
   ["nahled-velka-morava.png", 1280, 720, thumb({ bg: "nahled-zaklad-ep5-S01.png", big: "PŘEŽIL BYS?", badge: "VÁNOCE 863" })],
   ["nahled-velka-morava-B.png", 1280, 720, thumbB({ bg: "nahled-zaklad-ep5-S26.png", big: "BEZ STROMEČKU", badge: "VÁNOCE 863" })],
+  ["nahled-e5-short-1-stromecek.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-ep5-S26.png", top: "ŽÁDNÝ<br>STROMEČEK?", bottom: "VÁNOCE 863", shift: -258, size: 135 })],
+  ["nahled-e5-short-2-kapr.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-ep5-S23.png", top: "KAPR?<br>NEEXISTUJE", bottom: "VÁNOCE 863", shift: 0, size: 135 })],
+  ["nahled-e5-short-3-slunovrat.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-ep5-S19.png", top: "VÁNOCE<br>= SLUNOVRAT?", bottom: "VÁNOCE 863", shift: -360, size: 130 })],
+  ["nahled-e5-short-4-hlaholice.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-ep5-S17.png", top: "ÚPLNĚ NOVÉ<br>PÍSMO", bottom: "VELKÁ MORAVA", shift: -278, size: 135 })],
+  ["nahled-e5-short-5-cyril.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-ep5-S07.png", top: "PROČ PŘIŠLI<br>NA MORAVU?", bottom: "CYRIL A METODĚJ", shift: -386, size: 125 })],
+  ["nahled-e5-short-6-mikulcice.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-ep5-S09.png", top: "12 KOSTELŮ<br>V BAŽINÁCH", bottom: "VELKÁ MORAVA", shift: -80, size: 130 })],
+  ["nahled-e5-short-7-cyrilice.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-ep5-S32.png", top: "KONEC<br>VELKÉ MORAVY", bottom: "VELKÁ MORAVA", shift: -200, size: 130 })],
   ["nahled-keltove.png", 1280, 720, thumb({ bg: "nahled-zaklad-ep4-S15.png", big: "PŘEŽIL BYS?", badge: "KELTOVÉ" })],
   ["nahled-keltove-B.png", 1280, 720, thumbB({ bg: "nahled-zaklad-ep4-S20.png", big: "ZLATO Z DUHY", badge: "KELTOVÉ" })],
   ["nahled-e4-short-1-bohemia.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-ep4-S05.png", top: "PROČ<br>BOHEMIA?", bottom: "KELTOVÉ", shift: -350 })],

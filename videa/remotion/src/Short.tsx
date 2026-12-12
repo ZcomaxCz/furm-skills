@@ -13,10 +13,12 @@ import cues1 from "../../01-praha-1926/titulky.json";
 import cues2 from "../../02-cechy-1357/titulky.json";
 import cues3 from "../../03-doba-ledova/titulky.json";
 import cues4 from "../../04-keltove/titulky.json";
+import cues5 from "../../05-velka-morava/titulky.json";
 import { EpisodeVisual, FPS } from "./Episode";
 import { Episode2Visual } from "./Episode2";
 import { Episode3Visual } from "./Episode3";
 import { Episode4Visual } from "./Episode4";
+import { Episode5Visual } from "./Episode5";
 
 type Cue = { start: number; end: number; text: string };
 const EPISODES: Record<number, { Visual: React.FC; cues: Cue[]; dir: string; label: string }> = {
@@ -24,6 +26,7 @@ const EPISODES: Record<number, { Visual: React.FC; cues: Cue[]; dir: string; lab
   2: { Visual: Episode2Visual, cues: cues2 as Cue[], dir: "02-cechy-1357", label: "ČECHY 1357" },
   3: { Visual: Episode3Visual, cues: cues3 as Cue[], dir: "03-doba-ledova", label: "DOBA LEDOVÁ" },
   4: { Visual: Episode4Visual, cues: cues4 as Cue[], dir: "04-keltove", label: "KELTOVÉ" },
+  5: { Visual: Episode5Visual, cues: cues5 as Cue[], dir: "05-velka-morava", label: "VÁNOCE 863" },
 };
 
 // úseky v sekundách času hlavního videa
