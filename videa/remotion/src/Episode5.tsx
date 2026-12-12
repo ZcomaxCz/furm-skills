@@ -202,29 +202,34 @@ const Overlay5: React.FC<{ id: string; frames: number }> = ({ id, frames }) => {
       case "S11": return <FireGlow x="71%" y="42%" w={22} h={30} />;
       case "S13": return <Caption text="Gombíky · velkomoravské knoflíky" delay={120} />;
       case "S15": return <Caption text="Vánoce ← wîhe naht · svatá noc" delay={60} />;
-      case "S16": return <Candle x="50%" y="40%" />;
+      case "S16": return <Candle x="14%" y="35%" r={14} />;
       case "S17": return (
         <>
-          <Candle x="40%" y="45%" />
+          <Candle x="28%" y="38%" />
           <Caption text="Hlaholice" delay={40} />
         </>
       );
-      case "S18": return <Candle x="50%" y="35%" r={22} />;
+      case "S18": return <Candle x="12%" y="42%" r={18} />;
       case "S19": return (
         <>
-          <FireGlow x="50%" y="62%" />
-          <Sparks x={50} y={58} />
+          <FireGlow x="50%" y="65%" w={25} h={30} />
+          <Sparks x={50} y={55} />
           <Caption text="Zimní slunovrat" delay={60} />
         </>
       );
       case "S20": return (
         <>
-          <Candle x="60%" y="45%" />
+          <Candle x="57%" y="55%" />
           <Caption text="Kračún · karácsony" delay={40} />
         </>
       );
-      case "S21": return <Caption text="koleda ← calendae" delay={30} />;
-      case "S23": return <Candle x="50%" y="40%" r={20} />;
+      case "S21": return (
+        <>
+          <FireGlow x="11%" y="38%" w={14} h={20} />
+          <Caption text="koleda ← calendae" delay={30} />
+        </>
+      );
+      case "S23": return <Candle x="50.5%" y="52%" r={16} />;
       case "S25": return <FireGlow x="50%" y="50%" />;
       case "S26": return <Caption text="1812 · první stromek v Čechách" delay={60} />;
       case "S28": return <FireGlow x="30%" y="55%" w={25} h={30} />;
