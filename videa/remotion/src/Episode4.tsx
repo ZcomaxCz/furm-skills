@@ -1,9 +1,10 @@
-import { AbsoluteFill, Easing, Img, interpolate, random, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import data4 from "../../04-keltove/scenes.json";
 import durations4 from "../../04-keltove/audio/durations.json";
 import { makeEpisode } from "./Episode";
 import { Buttons, FlashOut, NextEpisode, makeVerdict } from "./Episode2";
 import { Caption, INK, ORANGE, PAPER, Title, font, usePop } from "./Overlays";
+import { FireGlow, Glow, Smoke, Sparks } from "./Effects";
 
 const DIR = "04-keltove";
 
@@ -113,71 +114,6 @@ const Label: React.FC<{ lon: number; lat: number; text: string; p: number; big?:
     >
       {text}
     </div>
-  );
-};
-
-// ---------- efekty ----------
-const FireGlow: React.FC<{ x?: string; y?: string }> = ({ x = "50%", y = "70%" }) => {
-  const f = useCurrentFrame();
-  const o = 0.22 + 0.1 * Math.sin(f / 4) + 0.06 * Math.sin(f / 1.7);
-  return (
-    <AbsoluteFill
-      style={{ background: `radial-gradient(ellipse 35% 40% at ${x} ${y}, rgba(255,150,60,1), rgba(255,150,60,0) 70%)`, opacity: o, mixBlendMode: "screen" }}
-    />
-  );
-};
-const Glow: React.FC<{ frames: number }> = ({ frames }) => {
-  const f = useCurrentFrame();
-  const o = interpolate(f, [frames * 0.3, frames], [0, 0.55], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  return <AbsoluteFill style={{ background: "radial-gradient(ellipse 30% 45% at 60% 50%, #fff, rgba(255,255,255,0) 70%)", opacity: o }} />;
-};
-
-// kouř z komínů: body v procentech obrazu
-const Smoke: React.FC<{ pts: [number, number][]; scale?: number }> = ({ pts, scale = 1 }) => {
-  const f = useCurrentFrame();
-  return (
-    <AbsoluteFill style={{ pointerEvents: "none" }}>
-      {pts.flatMap(([x, y], i) =>
-        Array.from({ length: 6 }).map((_, k) => {
-          const life = 120;
-          const t = ((f + k * (life / 6) + random(`o${i}`) * life) % life) / life;
-          const sz = (14 + t * 46) * scale;
-          return (
-            <div
-              key={`${i}-${k}`}
-              style={{
-                position: "absolute",
-                left: `calc(${x}% + ${Math.sin(t * 5 + i) * 10 * scale + t * 30 * scale}px - ${sz / 2}px)`,
-                top: `calc(${y}% - ${t * 150 * scale}px - ${sz / 2}px)`,
-                width: sz, height: sz, borderRadius: "50%",
-                background: "rgba(235,232,225,0.9)", filter: `blur(${4 + t * 8}px)`,
-                opacity: Math.sin(t * Math.PI) * 0.55,
-              }}
-            />
-          );
-        })
-      )}
-    </AbsoluteFill>
-  );
-};
-const Sparks: React.FC<{ x: number; y: number }> = ({ x, y }) => {
-  const f = useCurrentFrame();
-  return (
-    <AbsoluteFill style={{ pointerEvents: "none" }}>
-      {Array.from({ length: 14 }).map((_, i) => {
-        const life = 40 + random(`l${i}`) * 30;
-        const t = ((f + random(`p${i}`) * life) % life) / life;
-        return (
-          <div key={i} style={{
-            position: "absolute",
-            left: `calc(${x}% + ${(random(`d${i}`) - 0.5) * 120 * t}px)`,
-            top: `calc(${y}% - ${t * 220}px)`,
-            width: 5, height: 5, borderRadius: "50%", background: "#ffc46b",
-            boxShadow: "0 0 8px 3px rgba(255,150,50,0.8)", opacity: 1 - t,
-          }} />
-        );
-      })}
-    </AbsoluteFill>
   );
 };
 

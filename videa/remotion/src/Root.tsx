@@ -4,6 +4,7 @@ import { Short, ShortProps, shortFrames } from "./Short";
 import { Episode2, episode2Frames } from "./Episode2";
 import { Episode3, episode3Frames } from "./Episode3";
 import { Episode4, episode4Frames } from "./Episode4";
+import { Episode5, episode5Frames, MoravaMapPreview, SnowPreview } from "./Episode5";
 
 // shorty z dílu: úseky v sekundách hlavního videa
 const SHORTS: Record<string, ShortProps> = {
@@ -73,6 +74,9 @@ export const Root: React.FC = () => (
       width={1920}
       height={1080}
     />
+    <Composition id="VelkaMorava" component={Episode5} durationInFrames={episode5Frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="MoravaMapa" component={MoravaMapPreview} durationInFrames={420} fps={FPS} width={1920} height={1080} />
+    <Composition id="SnihTest" component={SnowPreview} durationInFrames={240} fps={FPS} width={1920} height={1080} />
     {Object.entries(SHORTS).map(([id, props]) => (
       <Composition
         key={id}
