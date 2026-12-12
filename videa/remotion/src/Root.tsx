@@ -24,6 +24,13 @@ const SHORTS: Record<string, ShortProps> = {
   "e3-short-5-tenisky": { episode: 3, title: "Tvoje tenisky by tě zabily", segments: [{ from: 312.31, to: 336.17 }] },
   "e3-short-6-pes": { episode: 3, title: "Odkud se vzal první pes?", segments: [{ from: 336.52, to: 365.6 }] },
   "e3-short-7-tlupa": { episode: 3, title: "Přijala by tě tlupa?", segments: [{ from: 158.1, to: 205.83 }] },
+  "e4-short-1-bohemia": { episode: 4, title: "Proč se nám říká Bohemia?", segments: [{ from: 37.86, to: 72.86 }] },
+  "e4-short-2-kalhoty": { episode: 4, title: "Římané se smáli kalhotám", segments: [{ from: 145.13, to: 183.0 }] },
+  "e4-short-3-mydlo": { episode: 4, title: "Mýdlo vymysleli Keltové?", segments: [{ from: 121.97, to: 144.78 }] },
+  "e4-short-4-duhovky": { episode: 4, title: "Zlaté mince z duhy", segments: [{ from: 230.41, to: 256.26 }] },
+  "e4-short-5-halloween": { episode: 4, title: "Halloween je keltský", segments: [{ from: 313.24, to: 349.76 }] },
+  "e4-short-6-rim": { episode: 4, title: "Keltové vyplenili Řím", segments: [{ from: 361.64, to: 392.14 }] },
+  "e4-short-7-zip": { episode: 4, title: "Zip v keltském hradišti", segments: [{ from: 413.26, to: 433.43 }] },
   "short-5-mlcet": {
     title: "Dokázal bys mlčet?",
     segments: [

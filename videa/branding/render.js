@@ -84,6 +84,15 @@ const shortThumb = ({ bg, top, bottom, shift = -230, size = 150 }) => `
 const safe = (inner) => inner.replace('<div style="position:absolute;left:507px', '<div style="position:absolute;left:507px;top:508px;width:1546px;height:423px;outline:6px dashed #0f0;z-index:9"></div><div style="position:absolute;left:507px');
 
 const jobs = [
+  ["nahled-keltove.png", 1280, 720, thumb({ bg: "nahled-zaklad-ep4-S15.png", big: "PŘEŽIL BYS?", badge: "KELTOVÉ" })],
+  ["nahled-keltove-B.png", 1280, 720, thumbB({ bg: "nahled-zaklad-ep4-S20.png", big: "ZLATO Z DUHY", badge: "KELTOVÉ" })],
+  ["nahled-e4-short-1-bohemia.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-ep4-S05.png", top: "PROČ<br>BOHEMIA?", bottom: "KELTOVÉ", shift: -350 })],
+  ["nahled-e4-short-2-kalhoty.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-ep4-S14.png", top: "KALHOTY<br>= BARBAR?", bottom: "KELTOVÉ", shift: -450, size: 140 })],
+  ["nahled-e4-short-3-mydlo.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-ep4-S12.png", top: "MÝDLO<br>OD KELTŮ?", bottom: "KELTOVÉ", shift: -580, size: 140 })],
+  ["nahled-e4-short-4-duhovky.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-ep4-S20.png", top: "MINCE<br>Z DUHY?", bottom: "KELTOVÉ", shift: -700 })],
+  ["nahled-e4-short-5-halloween.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-ep4-S29.png", top: "HALLOWEEN<br>OD KELTŮ?", bottom: "KELTOVÉ", shift: -500, size: 132 })],
+  ["nahled-e4-short-6-rim.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-ep4-S32.png", top: "VYPLENILI<br>ŘÍM!", bottom: "KELTOVÉ", shift: -450, size: 140 })],
+  ["nahled-e4-short-7-zip.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-ep4-S37.png", top: "ZIP<br>Z HRADIŠTĚ?", bottom: "KELTOVÉ", shift: -356, size: 140 })],
   ["nahled-doba-ledova.png", 1280, 720, thumb({ bg: "nahled-zaklad-ep3-S09.png", big: "PŘEŽIL BYS?", badge: "-27 000" })],
   ["nahled-doba-ledova-B.png", 1280, 720, thumb({ bg: "nahled-zaklad-ep3-S07.png", big: "BRRR!", badge: "DOBA LEDOVÁ" })],
   ["nahled-e3-short-1-mamut.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-ep3-S09.png", top: "POTKAL BYS<br>MAMUTA?", bottom: "DOBA LEDOVÁ", shift: -300, size: 140 })],
@@ -122,7 +131,8 @@ const jobs = [
 
 (async () => {
   const browser = await chromium.launch();
-  for (const [name, w, h, html] of jobs) {
+  const only = process.argv[2];
+  for (const [name, w, h, html] of jobs.filter((j) => !only || j[0].includes(only))) {
     const page = await browser.newPage({ viewport: { width: w, height: h } });
     await page.setContent(`<style>${css}</style>${html}`, { waitUntil: "load" });
     await page.evaluate(() => document.fonts.ready);
