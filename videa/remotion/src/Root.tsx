@@ -1,6 +1,7 @@
 import { Composition } from "remotion";
 import { Episode, episodeFrames, FPS } from "./Episode";
 import { Short, ShortProps, shortFrames } from "./Short";
+import { XmasShort, xmasFrames, XMAS } from "./XmasShort";
 import { Episode2, episode2Frames } from "./Episode2";
 import { Episode3, episode3Frames } from "./Episode3";
 import { Episode4, episode4Frames } from "./Episode4";
@@ -84,6 +85,9 @@ export const Root: React.FC = () => (
     <Composition id="VelkaMorava" component={Episode5} durationInFrames={episode5Frames} fps={FPS} width={1920} height={1080} />
     <Composition id="MoravaMapa" component={MoravaMapPreview} durationInFrames={420} fps={FPS} width={1920} height={1080} />
     <Composition id="SnihTest" component={SnowPreview} durationInFrames={240} fps={FPS} width={1920} height={1080} />
+    {Object.keys(XMAS).map((k) => (
+      <Composition key={k} id={`vanoce-${k}`} component={XmasShort} defaultProps={{ k }} durationInFrames={xmasFrames(k)} fps={FPS} width={1080} height={1920} />
+    ))}
     {Object.entries(SHORTS).map(([id, props]) => (
       <Composition
         key={id}

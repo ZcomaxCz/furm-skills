@@ -1,0 +1,30 @@
+{
+ "title": "Vánoce v Praze 1926",
+ "scenes": [
+  {
+   "id": "X01",
+   "narration": "Jak bys slavil Vánoce v Praze roku 1926? Překvapivě povědomě.",
+   "image": "01-praha-1926/flow/S06.mp4"
+  },
+  {
+   "id": "X02",
+   "narration": "Na trzích se prodávají stromečky a v kádích na ulici plavou kapři.",
+   "image": "01-praha-1926/flow/S09.png"
+  },
+  {
+   "id": "X03",
+   "narration": "Doma pak stromeček se svíčkami. Opravdovými, hořícími. Na stole rybí polévka, smažený kapr a bramborový salát.",
+   "image": "01-praha-1926/flow/S20.png"
+  },
+  {
+   "id": "X04",
+   "narration": "A velká novinka? Rádio. Pravidelně se vysílá teprve tři roky, takže se celá rodina tlačí u sluchátek.",
+   "image": "01-praha-1926/flow/S30.png"
+  },
+  {
+   "id": "X05",
+   "narration": "Dárky nosí Ježíšek, žádný Santa. Takže Vánoce 1926 bys přežil. A celý díl o Praze najdeš na kanálu.",
+   "image": "01-praha-1926/flow/S19.mp4"
+  }
+ ]
+}

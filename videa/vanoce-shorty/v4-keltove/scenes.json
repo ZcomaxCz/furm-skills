@@ -1,0 +1,30 @@
+{
+ "title": "Proč věšíme jmelí?",
+ "scenes": [
+  {
+   "id": "X01",
+   "narration": "Proč si na Vánoce věšíme jmelí? Možná kvůli Keltům.",
+   "image": "04-keltove/flow/S27.png"
+  },
+  {
+   "id": "X02",
+   "narration": "Římský spisovatel Plinius popsal, jak druid v bílém rouchu vyleze na posvátný dub a zlatým srpem odřízne jmelí. Pro druidy bylo svaté.",
+   "image": "04-keltove/flow/S28.png"
+  },
+  {
+   "id": "X03",
+   "narration": "A jmelí zelená, i když je všechno kolem holé a zmrzlé. Možná proto v něm lidé viděli znamení, že život zimu přežije.",
+   "image": "04-keltove/flow/S11.png"
+  },
+  {
+   "id": "X04",
+   "narration": "Vánoce Keltové neznali. Ale hodovat uměli. Pečené vepřové, chléb a pivo.",
+   "image": "04-keltove/flow/S23.png"
+  },
+  {
+   "id": "X05",
+   "narration": "Až si letos dáš jmelí nad dveře, vzpomeň si na druidy. Celý díl o Keltech najdeš na kanálu.",
+   "image": "04-keltove/flow/S39.png"
+  }
+ ]
+}

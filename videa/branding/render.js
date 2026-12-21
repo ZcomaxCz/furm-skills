@@ -86,6 +86,10 @@ const safe = (inner) => inner.replace('<div style="position:absolute;left:507px'
 const jobs = [
   ["nahled-velka-morava.png", 1280, 720, thumb({ bg: "nahled-zaklad-ep5-S01.png", big: "PŘEŽIL BYS?", badge: "VÁNOCE 863" })],
   ["nahled-velka-morava-B.png", 1280, 720, thumbB({ bg: "nahled-zaklad-ep5-S26.png", big: "BEZ STROMEČKU", badge: "VÁNOCE 863" })],
+  ["nahled-vanoce-v1-praha.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-xmas1-S20.png", top: "VÁNOCE<br>V ROCE 1926", bottom: "VÁNOČNÍ SPECIÁL", shift: 0, size: 135 })],
+  ["nahled-vanoce-v2-cechy.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-xmas2-S16.png", top: "VÁNOCE<br>ZA KARLA IV.", bottom: "VÁNOČNÍ SPECIÁL", shift: -134, size: 135 })],
+  ["nahled-vanoce-v3-ledova.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-xmas3-S34.png", top: "VÁNOCE<br>V DOBĚ LEDOVÉ?", bottom: "VÁNOČNÍ SPECIÁL", shift: -382, size: 125 })],
+  ["nahled-vanoce-v4-keltove.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-xmas4-S27.png", top: "PROČ<br>VĚŠÍME JMELÍ?", bottom: "VÁNOČNÍ SPECIÁL", shift: -150, size: 135 })],
   ["nahled-e5-short-1-stromecek.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-ep5-S26.png", top: "ŽÁDNÝ<br>STROMEČEK?", bottom: "VÁNOCE 863", shift: -258, size: 135 })],
   ["nahled-e5-short-2-kapr.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-ep5-S23.png", top: "KAPR?<br>NEEXISTUJE", bottom: "VÁNOCE 863", shift: 0, size: 135 })],
   ["nahled-e5-short-3-slunovrat.png", 1080, 1920, shortThumb({ bg: "nahled-zaklad-ep5-S19.png", top: "VÁNOCE<br>= SLUNOVRAT?", bottom: "VÁNOCE 863", shift: -360, size: 130 })],

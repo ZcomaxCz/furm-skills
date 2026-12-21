@@ -1,0 +1,30 @@
+{
+ "title": "Vánoce v době ledové?",
+ "scenes": [
+  {
+   "id": "X01",
+   "narration": "Vánoce v době ledové? Ty tu nejsou. Do narození Krista zbývá ještě přes pětadvacet tisíc let.",
+   "image": "03-doba-ledova/flow/S36.png"
+  },
+  {
+   "id": "X02",
+   "narration": "Ale nejdelší noc v roce tu je. Zimní slunovrat. Pro lidi, kteří žijí jen ze světla a ohně, je to důležitá chvíle. Od teď už dne přibývá.",
+   "image": "03-doba-ledova/flow/S27.png"
+  },
+  {
+   "id": "X03",
+   "narration": "Jestli ho slavili, nevíme jistě. Ale víme, že se rádi zdobili. Korálky z mamutoviny a mušle, které sem putovaly z velké dálky.",
+   "image": "03-doba-ledova/flow/S34.mp4"
+  },
+  {
+   "id": "X04",
+   "narration": "Takže tvoje Vánoce? Teplo u ohně, kus pečeně a dárek v podobě kožichu.",
+   "image": "03-doba-ledova/flow/S18.png"
+  },
+  {
+   "id": "X05",
+   "narration": "Celý díl o době ledové najdeš na kanálu.",
+   "image": "03-doba-ledova/flow/S38.mp4"
+  }
+ ]
+}
